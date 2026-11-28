@@ -1,5 +1,38 @@
 [
   {
+    "id": "0bc752cc-8bb7-5501-9602-cbec6a4eff67",
+    "first_seen": "2026-11-28T23:29:23.127159+00:00",
+    "header": "Planned work: Heatherdale Station carpark closure",
+    "description": "7am to 3.30pm Saturday 28 November\u00a0 The Heatherdale Station carpark will be closed, due to maintenance works. For your safety, please observe any signage and instructions in place during this time.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-LIL:"
+    ]
+  },
+  {
+    "id": "8ca01adc-d879-5399-bf3d-49b2beaf68f3",
+    "first_seen": "2026-11-28T23:29:23.127159+00:00",
+    "header": "Major Delay",
+    "description": "Delays up to 45 minutes, now clearing after an earlier equipment fault in the Laverton area.  Select services may terminate/originate at intermediate stations.  Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-WER:",
+      "aus:vic:vic-02-WER-R:"
+    ]
+  },
+  {
+    "id": "9a411b60-7b39-5069-9a11-7de4e247aee9",
+    "first_seen": "2026-11-28T23:29:23.127159+00:00",
+    "header": "Planned work: Springvale Station car space closure",
+    "description": "4am Sunday 29 November to 11.59pm Thursday 3 December\u00a0 Up to 10 spaces in the Springvale Station carpark are closed, due to maintenance works. For your safety, please observe any signage and instructions in place during this time.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-PKM:",
+      "aus:vic:vic-02-CBE:",
+      "aus:vic:vic-02-PKM-R:"
+    ]
+  },
+  {
     "id": "8d751bc7-c2fb-50f8-aa95-178af3f8b35a",
     "first_seen": "2026-11-28T07:19:06.439497+00:00",
     "header": "Other Information",
