@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-22T20:58:52.940169",
+  "generated": "2026-11-29T22:06:03.046906",
   "groups": {
     "frankston": "Frankston / Stony Point",
     "burnley": "Burnley",
@@ -1645,8 +1645,7 @@
         "bayside",
         "burnley",
         "frankston",
-        "vline",
-        "yarra"
+        "vline"
       ]
     },
     {
@@ -2175,7 +2174,8 @@
       "id": "vic:rail:WER",
       "name": "Werribee",
       "groups": [
-        "bayside"
+        "bayside",
+        "vline"
       ]
     },
     {
