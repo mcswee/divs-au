@@ -1,5 +1,37 @@
 [
   {
+    "id": "57bb1446-b5d1-5d2c-abbc-6f4f1c5a8e8c",
+    "first_seen": "2026-11-29T23:50:07.407479+00:00",
+    "header": "Major Delay",
+    "description": "Delays up to 25 minutes now clearing after an earlier trespasser in the Footscray area.  Select services may terminate/originate at intermediate locations.  Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-WER-R:",
+      "aus:vic:vic-02-WER:"
+    ]
+  },
+  {
+    "id": "27d3e1f8-176a-5758-8aba-95f7125297c6",
+    "first_seen": "2026-11-29T23:50:07.407479+00:00",
+    "header": "Major Delay",
+    "description": "Delays up to 25 minutes now clearing after an earlier trespasser in the Footscray area.  Select services may terminate/originate at intermediate locations.  Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-WIL-R:",
+      "aus:vic:vic-02-WIL:"
+    ]
+  },
+  {
+    "id": "7cd3659f-65a8-5c37-a624-2dd9dc4a9fcf",
+    "first_seen": "2026-11-29T23:50:07.407479+00:00",
+    "header": "Major Delay",
+    "description": "Delays up to 25 minutes now clearing after an earlier trespasser in the Footscray area.  Select services may terminate/originate at intermediate locations.  Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-SUY:"
+    ]
+  },
+  {
     "id": "24556fe1-20ba-5097-afb7-3ef26e1750e5",
     "first_seen": "2026-11-29T16:08:02.792268+00:00",
     "header": "Planned work: Buses replace trains between Caulfield and Dandenong",
