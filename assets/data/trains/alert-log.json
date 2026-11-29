@@ -1,5 +1,61 @@
 [
   {
+    "id": "24556fe1-20ba-5097-afb7-3ef26e1750e5",
+    "first_seen": "2026-11-29T16:08:02.792268+00:00",
+    "header": "Planned work: Buses replace trains between Caulfield and Dandenong",
+    "description": "8.30pm to last service each night, Sunday 29 November to Wednesday 2 December",
+    "effect": "MODIFIED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-PKM:",
+      "aus:vic:vic-02-CBE:",
+      "aus:vic:vic-02-PKM-R:"
+    ]
+  },
+  {
+    "id": "999f8333-af9e-5278-b8b4-2265b348cff4",
+    "first_seen": "2026-11-29T16:08:02.792268+00:00",
+    "header": "Planned work: Night works between Caulfield and Dandenong",
+    "description": "9pm to 4am each night, Sunday 29 November to Thursday 3 December  To improve the safety and efficiency of Melbourne\u2019s metropolitan rail network, critical safety works will be undertaken along the Cranbourne and Pakenham lines. These critical safety works form part of Metro\u2019s annual works program to maintain and renew the rail network.  What to expect:  medium to high level construction noise during the set up and use of the heavy machinery rail grinding works that will cause a short-term immediate increase in noise once completed, that will decrease over time increased noise, dust and local traffic in the works area or the rail corridor traffic management in place, as required.  Every effort will be made to carry out these works with respect for our valued neighbours. Works may be subject to change due to weather conditions and operational requirements.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-PKM:",
+      "aus:vic:vic-02-CBE:",
+      "aus:vic:vic-02-PKM-R:"
+    ]
+  },
+  {
+    "id": "d69012ba-7d19-576f-b771-19768426fc12",
+    "first_seen": "2026-11-29T16:08:02.792268+00:00",
+    "header": "Planned work: Night works between Lalor and Epping",
+    "description": "11.50pm to 4am each night, Sunday 29 November to Wednesday 3 December  To improve the safety and efficiency of Melbourne\u2019s metropolitan rail network, critical safety works will be undertaken along the Mernda Line. These critical safety works form part of Metro\u2019s annual works program to maintain and renew the rail network.  What to expect:  medium to high level construction noise during the set up and use of the heavy machinery rail grinding works that will cause a short-term immediate increase in noise once completed, that will decrease over time increased noise, dust and local traffic in the works area or the rail corridor traffic management in place, as required.  Every effort will be made to carry out these works with respect for our valued neighbours. Works may be subject to change due to weather conditions and operational requirements.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-MDD-R:",
+      "aus:vic:vic-02-MDD:"
+    ]
+  },
+  {
+    "id": "b1d2a2e1-2a0a-5f95-a422-ae3f4ecfb952",
+    "first_seen": "2026-11-29T16:08:02.792268+00:00",
+    "header": "Planned work: Night works between Windsor and Balaclava",
+    "description": "11.50pm to 4am each night, Sunday 29 November to Wednesday 3 December  To improve the safety and efficiency of Melbourne\u2019s metropolitan rail network, critical safety works will be undertaken along the Sandringham Line. These critical safety works form part of Metro\u2019s annual works program to maintain and renew the rail network.  What to expect:  medium to high level construction noise during the set up and use of the heavy machinery rail grinding works that will cause a short-term immediate increase in noise once completed, that will decrease over time increased noise, dust and local traffic in the works area or the rail corridor traffic management in place, as required.  Every effort will be made to carry out these works with respect for our valued neighbours. Works may be subject to change due to weather conditions and operational requirements.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-SHM:"
+    ]
+  },
+  {
+    "id": "6eb3c551-d39c-526a-be58-6cb661862004",
+    "first_seen": "2026-11-29T16:08:02.792268+00:00",
+    "header": "Planned work: Night works between Blackburn and Nunawading",
+    "description": "11.50pm to 4am each night, Sunday 29 November to Wednesday 3 December  To improve the safety and efficiency of Melbourne\u2019s metropolitan rail network, critical safety works will be undertaken along the Belgrave and Lilydale lines. These critical safety works form part of Metro\u2019s annual works program to maintain and renew the rail network.  What to expect:  medium to high level construction noise during the set up and use of the heavy machinery rail grinding works that will cause a short-term immediate increase in noise once completed, that will decrease over time increased noise, dust and local traffic in the works area or the rail corridor traffic management in place, as required.  Every effort will be made to carry out these works with respect for our valued neighbours. Works may be subject to change due to weather conditions and operational requirements.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-LIL:",
+      "aus:vic:vic-02-BEG:"
+    ]
+  },
+  {
     "id": "0bc752cc-8bb7-5501-9602-cbec6a4eff67",
     "first_seen": "2026-11-28T23:29:23.127159+00:00",
     "header": "Planned work: Heatherdale Station carpark closure",
