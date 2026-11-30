@@ -1,5 +1,47 @@
 [
   {
+    "id": "f961ec73-57c4-536f-afac-9aec6efe933b",
+    "first_seen": "2026-11-30T07:36:41.754570+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 15 minutes after a trespasser in the Moorabbin area.  Trains may terminate/originate at intermediate stations.  Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-FKN:"
+    ]
+  },
+  {
+    "id": "5f8f7543-b188-5b93-9304-efb9e763c978",
+    "first_seen": "2026-11-30T07:36:41.754570+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 15 minutes after vandalism in the Cardinia Road area.  Trains may terminate/originate at intermediate stations.  Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-PKM:",
+      "aus:vic:vic-02-PKM-R:"
+    ]
+  },
+  {
+    "id": "89b214ed-e29e-50ef-8bb1-f47b31aa0cc3",
+    "first_seen": "2026-11-30T07:36:41.754570+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between Caulfield and Dandenong from 8:30pm to last train tonight, while maintenance and renewal works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-PKM:",
+      "aus:vic:vic-02-PKM-R:"
+    ]
+  },
+  {
+    "id": "f54d709a-0600-5451-9d19-c112fa4401db",
+    "first_seen": "2026-11-30T07:36:41.754570+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between Caulfield and Dandenong from 8:30pm to last train tonight, while maintenance and renewal works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-CBE:"
+    ]
+  },
+  {
     "id": "57bb1446-b5d1-5d2c-abbc-6f4f1c5a8e8c",
     "first_seen": "2026-11-29T23:50:07.407479+00:00",
     "header": "Major Delay",
