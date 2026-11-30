@@ -1,5 +1,16 @@
 [
   {
+    "id": "a8502f1d-ffc8-5fa7-b3c9-4a2491ac1e5a",
+    "first_seen": "2026-11-30T21:04:29.073986+00:00",
+    "header": "Planned work: Buses replace trains from Newport to Werribee",
+    "description": "11.50pm to last service each night, Monday 30 November and Tuesday 1 December",
+    "effect": "MODIFIED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-WER:",
+      "aus:vic:vic-02-WER-R:"
+    ]
+  },
+  {
     "id": "f961ec73-57c4-536f-afac-9aec6efe933b",
     "first_seen": "2026-11-30T07:36:41.754570+00:00",
     "header": "Minor Delay",
