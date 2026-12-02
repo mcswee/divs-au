@@ -1,5 +1,28 @@
 [
   {
+    "id": "baf19e47-db0e-5115-a6b6-0593f6847441",
+    "first_seen": "2026-12-02T21:07:29.666993+00:00",
+    "header": "Planned work: Tottenham Station car space closures",
+    "description": "7am Thursday 3 December to 6pm Friday 4 December 15 car spaces in this car park are closed due to project works. For your safety, please follow signage in place during this time.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-SUY:"
+    ]
+  },
+  {
+    "id": "2f1b2a49-cba1-5d64-944e-5165abc63ea5",
+    "first_seen": "2026-12-02T21:07:29.666993+00:00",
+    "header": "Planned work: Newport Station car space closure",
+    "description": "7am Thursday 3 December to 5pm Monday 7 December\u00a0 Up to 10 spaces in the Newport Station carpark are closed, due to maintenance works. For your safety, please observe any signage and instructions in place during this time.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-WER:",
+      "aus:vic:vic-02-WIL-R:",
+      "aus:vic:vic-02-WIL:",
+      "aus:vic:vic-02-WER-R:"
+    ]
+  },
+  {
     "id": "d2e0b6be-a4ee-5fd7-b011-b20eab1d4b89",
     "first_seen": "2026-12-02T14:59:12.029890+00:00",
     "header": "Planned work: Buses replace trains between Heidelberg to Greensborough",
