@@ -1,5 +1,59 @@
 [
   {
+    "id": "d2e0b6be-a4ee-5fd7-b011-b20eab1d4b89",
+    "first_seen": "2026-12-02T14:59:12.029890+00:00",
+    "header": "Planned work: Buses replace trains between Heidelberg to Greensborough",
+    "description": "8.30pm to last service each night, Wednesday 2 December to Thursday 3 December",
+    "effect": "MODIFIED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-HBE:",
+      "aus:vic:vic-02-HBE-R:"
+    ]
+  },
+  {
+    "id": "7b0416ab-d6c1-5464-827d-dfadff5f036e",
+    "first_seen": "2026-12-02T14:59:12.029890+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between Heidelberg and Greensborough from 8:30pm to last train tonight, while project works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-HBE:",
+      "aus:vic:vic-02-HBE-R:"
+    ]
+  },
+  {
+    "id": "d4c22032-dbf3-54a6-a13f-6840a5868a71",
+    "first_seen": "2026-12-02T14:59:12.029890+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between Caulfield and Dandenong from 8:30pm to last train tonight, while maintenance and renewal works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-CBE:"
+    ]
+  },
+  {
+    "id": "2f35f6b1-9501-5a9f-b553-d155044362ee",
+    "first_seen": "2026-12-02T14:59:12.029890+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between Caulfield and Dandenong from 8:30pm to last train tonight, while maintenance and renewal works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-PKM-R:",
+      "aus:vic:vic-02-PKM:"
+    ]
+  },
+  {
+    "id": "b8802ff6-5ee3-5e41-833b-0111663b50d2",
+    "first_seen": "2026-12-02T14:59:12.029890+00:00",
+    "header": "Planned work: Hoppers Crossing Station car space closure",
+    "description": "11pm Wednesday 2 December to 5pm Tuesday 8 December\u00a0 Up to 120 spaces in the Hoppers Crossing Station carpark are closed, due to maintenance works. For your safety, please observe any signage and instructions in place during this time.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-WER-R:",
+      "aus:vic:vic-02-WER:"
+    ]
+  },
+  {
     "id": "ab09810a-f92a-537c-a3c3-15eef8fedbab",
     "first_seen": "2026-12-01T08:25:13.405602+00:00",
     "header": "Planned Works",
