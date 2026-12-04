@@ -1,5 +1,27 @@
 [
   {
+    "id": "29a00367-d325-5507-9126-85ebc65b3892",
+    "first_seen": "2026-12-04T09:58:22.930089+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between North Melbourne, Werribee and Williamstown from 8:50pm Friday 4 December to last train Sunday 6 December, while maintenance and renewal works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-WER:",
+      "aus:vic:vic-02-WER-R:"
+    ]
+  },
+  {
+    "id": "a1605241-6510-5cc3-a545-1b588a5fc24d",
+    "first_seen": "2026-12-04T09:58:22.930089+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between North Melbourne, Werribee and Williamstown from 8:50pm Friday 4 December to last train Sunday 6 December, while maintenance and renewal works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-WIL:",
+      "aus:vic:vic-02-WIL-R:"
+    ]
+  },
+  {
     "id": "d6e603a4-bdae-5ad2-b6fd-9cfedf0aaaae",
     "first_seen": "2026-12-04T00:43:57.163070+00:00",
     "header": "Minor Delay",
