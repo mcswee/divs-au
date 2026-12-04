@@ -1,5 +1,52 @@
 [
   {
+    "id": "40309cf1-5fee-5e8e-8f5e-f128902e85ba",
+    "first_seen": "2026-12-04T13:31:13.725964+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between Dandenong and East Pakenham from 12:30am Saturday 5 December to last train Sunday 6 December, while maintenance and renewal works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-PKM-R:",
+      "aus:vic:vic-02-PKM:"
+    ]
+  },
+  {
+    "id": "0125028e-f487-5290-ac94-b83b271c0311",
+    "first_seen": "2026-12-04T13:31:13.725964+00:00",
+    "header": "Major Delay",
+    "description": "Delays over 60 minutes now clearing after a track fault in the Upwey area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-BEG:"
+    ]
+  },
+  {
+    "id": "8ebdca33-f1b7-5043-85fe-914e572533d8",
+    "first_seen": "2026-12-04T13:31:13.725964+00:00",
+    "header": "Planned work: Buses replace trains between North Melbourne, Werribee and Williamstown",
+    "description": "8.50pm Friday 4 December to last service Sunday 6 December",
+    "effect": "MODIFIED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-WIL:",
+      "aus:vic:vic-02-WER:",
+      "aus:vic:vic-02-WIL-R:",
+      "aus:vic:vic-02-WER-R:"
+    ]
+  },
+  {
+    "id": "db6661c4-047e-5365-a186-2dc8701700eb",
+    "first_seen": "2026-12-04T13:31:13.725964+00:00",
+    "header": "Planned work: Weekend works between North Melbourne, Werribee and Williamstown",
+    "description": "9pm Friday 4 December to 4am Monday 7 December\u00a0  To improve the safety and efficiency of Melbourne\u2019s metropolitan rail network, critical safety works will be undertaken along the Werribee and Williamstown lines. These critical safety works form part of Metro\u2019s annual works program to maintain and renew the rail network.  What to expect:  medium to high level construction noise during the set up and use of the heavy machinery rail grinding works that will cause a short-term immediate increase in noise once completed, that will decrease over time increased noise, dust and local traffic in the works area or the rail corridor traffic management in place, as required.  Every effort will be made to carry out these works with respect for our valued neighbours. Works may be subject to change due to weather conditions and operational requirements.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-WIL:",
+      "aus:vic:vic-02-WER:",
+      "aus:vic:vic-02-WIL-R:",
+      "aus:vic:vic-02-WER-R:"
+    ]
+  },
+  {
     "id": "29a00367-d325-5507-9126-85ebc65b3892",
     "first_seen": "2026-12-04T09:58:22.930089+00:00",
     "header": "Planned Works",
