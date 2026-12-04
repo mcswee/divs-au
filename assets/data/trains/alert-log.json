@@ -1,5 +1,16 @@
 [
   {
+    "id": "d6e603a4-bdae-5ad2-b6fd-9cfedf0aaaae",
+    "first_seen": "2026-12-04T00:43:57.163070+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes now clearing after an earlier equipment fault in the Newport area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-WIL:",
+      "aus:vic:vic-02-WIL-R:"
+    ]
+  },
+  {
     "id": "baf19e47-db0e-5115-a6b6-0593f6847441",
     "first_seen": "2026-12-02T21:07:29.666993+00:00",
     "header": "Planned work: Tottenham Station car space closures",
