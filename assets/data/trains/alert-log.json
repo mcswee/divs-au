@@ -1,5 +1,15 @@
 [
   {
+    "id": "6463abfe-7f13-5095-84a6-12286793f3be",
+    "first_seen": "2026-12-05T07:07:56.316657+00:00",
+    "header": "Planned Works",
+    "description": "All trains will run direct to/from Flinders Street, not via the City Loop from 8pm Saturday 5 December to last train Sunday 6 December, while maintenance and renewal works take place.   To City Loop: Change at Flinders Street and take a train from platforms 1, 2 or 3.  From City Loop: Take a train from platform 2 or 3 and change at Flinders Street.  Allow extra travel time. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-CGB:"
+    ]
+  },
+  {
     "id": "232366bd-e8f5-575e-a957-db1b6f47b17b",
     "first_seen": "2026-12-05T00:45:45.961736+00:00",
     "header": "Major Delay",
