@@ -1,5 +1,15 @@
 [
   {
+    "id": "232366bd-e8f5-575e-a957-db1b6f47b17b",
+    "first_seen": "2026-12-05T00:45:45.961736+00:00",
+    "header": "Major Delay",
+    "description": "Delays up to 20 minutes now clearing after earlier trespassers in both the Footscray and Sunshine areas.  Trains may terminate/originate from intermediate stations.  Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-SUY:"
+    ]
+  },
+  {
     "id": "61e040de-a669-5632-9e96-c870944eeaa7",
     "first_seen": "2026-12-04T21:54:49.812226+00:00",
     "header": "Planned work: Buses replace trains between Dandenong and East Pakenham",
