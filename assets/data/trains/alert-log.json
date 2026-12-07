@@ -1,5 +1,27 @@
 [
   {
+    "id": "06f8ac0c-a16b-5f77-b927-3a5356718be3",
+    "first_seen": "2026-12-07T07:31:12.841371+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between Parliament and Macleod/Reservoir from 8:30pm to last train tonight, while maintenance and renewal works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-HBE:",
+      "aus:vic:vic-02-HBE-R:"
+    ]
+  },
+  {
+    "id": "345f7800-be7c-5b8b-bb18-1a24c9a9d91f",
+    "first_seen": "2026-12-07T07:31:12.841371+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between Parliament and Macleod/Reservoir from 8:30pm to last train tonight, while maintenance and renewal works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-MDD:",
+      "aus:vic:vic-02-MDD-R:"
+    ]
+  },
+  {
     "id": "5b5fe1ee-a507-557f-8fbc-de7639b82538",
     "first_seen": "2026-12-07T00:00:09.453995+00:00",
     "header": "Planned work: Reservoir Station car space closure",
