@@ -1,5 +1,27 @@
 [
   {
+    "id": "5b5fe1ee-a507-557f-8fbc-de7639b82538",
+    "first_seen": "2026-12-07T00:00:09.453995+00:00",
+    "header": "Planned work: Reservoir Station car space closure",
+    "description": "7am Monday 7 December to 5pm Thursday 10 December\u00a0 Up to 10 spaces in the Reservoir Station carpark are closed, due to maintenance works. For your safety, please observe any signage and instructions in place during this time.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-MDD-R:",
+      "aus:vic:vic-02-MDD:"
+    ]
+  },
+  {
+    "id": "89f02290-c777-599a-b310-37593908af61",
+    "first_seen": "2026-12-07T00:00:09.453995+00:00",
+    "header": "Planned work: Regent Station car space closure",
+    "description": "3am Monday 7 December to 7am Thursday 10 December\u00a0 Up to 10 spaces in the Regent Station carpark are closed, due to maintenance works. For your safety, please observe any signage and instructions in place during this time.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-MDD-R:",
+      "aus:vic:vic-02-MDD:"
+    ]
+  },
+  {
     "id": "ea796d5f-f4c9-5a07-be6c-26d67391e9d0",
     "first_seen": "2026-12-05T16:30:39.182378+00:00",
     "header": "Planned work: Trains run direct to and from Flinders Street, not via the City Loop",
