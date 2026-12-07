@@ -1,5 +1,73 @@
 [
   {
+    "id": "7ccea0a4-856a-5a1c-8776-b869636217d7",
+    "first_seen": "2026-12-07T21:38:55.835760+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes due to a vehicle hitting the Wantirna Road bridge near Ringwood. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-LIL:"
+    ]
+  },
+  {
+    "id": "9af53322-5caa-599a-bf1c-47b9468a846d",
+    "first_seen": "2026-12-07T21:38:55.835760+00:00",
+    "header": "Planned work: Trains run direct to and from Flinders Street, not via the City Loop",
+    "description": "9pm to last service each night, Monday 7 December to Wednesday 9 December\u00a0 \u00a0 From Southern Cross  Take a train from platforms 11, 12 or 13 and change at Flinders Street. To Southern Cross  Change at Flinders Street and take a train from Platform 10. To City Loop  Change at Richmond and take a train from Platform 3. From City Loop  Take a train from Platform 2 and change at Flinders Street.",
+    "effect": "MODIFIED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-GWY:",
+      "aus:vic:vic-02-LIL:",
+      "aus:vic:vic-02-BEG:"
+    ]
+  },
+  {
+    "id": "32d2799a-1382-5d75-b781-199d85d0a0b0",
+    "first_seen": "2026-12-07T21:38:55.835760+00:00",
+    "header": "Planned work: Night works between Flinders Street, Reservoir and Macleod",
+    "description": "9pm to 4am each night, Monday 7 December to Wednesday 9 December  To improve the safety and efficiency of Melbourne\u2019s metropolitan rail network, critical safety works will be undertaken along the Mernda and Hurstbridge lines. These critical safety works form part of Metro\u2019s annual works program to maintain and renew the rail network.  What to expect:  medium to high level construction noise during the set up and use of the heavy machinery rail grinding works that will cause a short-term immediate increase in noise once completed, that will decrease over time increased noise, dust and local traffic in the works area or the rail corridor traffic management in place, as required.  Every effort will be made to carry out these works with respect for our valued neighbours. Works may be subject to change due to weather conditions and operational requirements.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-HBE-R:",
+      "aus:vic:vic-02-MDD:",
+      "aus:vic:vic-02-MDD-R:",
+      "aus:vic:vic-02-HBE:"
+    ]
+  },
+  {
+    "id": "160cb8b3-1426-576f-9699-8e74cdcf5b35",
+    "first_seen": "2026-12-07T21:38:55.835760+00:00",
+    "header": "Planned work: Buses replace trains between Parliament and Reservoir",
+    "description": "8.30pm to last service each night, Monday 7 December to Wednesday 9 December",
+    "effect": "MODIFIED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-MDD-R:",
+      "aus:vic:vic-02-MDD:"
+    ]
+  },
+  {
+    "id": "bd4938a2-ab17-5305-89c5-8e104d3d5f3d",
+    "first_seen": "2026-12-07T21:38:55.835760+00:00",
+    "header": "Planned work: Buses replace trains between Parliament and Macleod",
+    "description": "8.45pm to last service each night, Monday 7 December to Wednesday 9 December",
+    "effect": "MODIFIED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-HBE-R:",
+      "aus:vic:vic-02-HBE:"
+    ]
+  },
+  {
+    "id": "ef0af931-f654-58ee-90a3-e0ba9a77ef1e",
+    "first_seen": "2026-12-07T21:38:55.835760+00:00",
+    "header": "Planned work: Buses replace trains from Newport to Werribee",
+    "description": "11.50pm to last service each night, Monday 7 December to Thursday 10 December",
+    "effect": "MODIFIED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-WER:",
+      "aus:vic:vic-02-WER-R:"
+    ]
+  },
+  {
     "id": "06f8ac0c-a16b-5f77-b927-3a5356718be3",
     "first_seen": "2026-12-07T07:31:12.841371+00:00",
     "header": "Planned Works",
