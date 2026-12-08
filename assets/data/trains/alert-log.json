@@ -1,5 +1,144 @@
 [
   {
+    "id": "8ca27cc3-86a6-5ed1-b1e1-0e39a1e0a60a",
+    "first_seen": "2026-12-08T10:37:23.326422+00:00",
+    "header": "Planned Works",
+    "description": "Pakenham and Cranbourne line services will operate as a shuttle service between South Yarra and East Pakenham/Cranbourne from 8:30pm to last train tonight, while project works take place. Note: \u2022 No trains will be running through Arden, Parkville, State Library, Town Hall or Anzac stations. \u2022 Shuttle buses will operate between North Melbourne, Parkville and Arden. To Metro Tunnel \u2022 Take a Frankston train to Melbourne Central and transfer to State Library. \u2022 Take a Frankston or Sandringham train to Flinders St and transfer to Town Hall. To City \u2022 Take a Frankston or Sandringham train to the City. From Metro Tunnel \u2022 From State Library, go to Melbourne Central and take a Frankston train to South Yarra. \u2022 From Town Hall, go to Flinders St and take a Frankston or Sandringham train to South Yarra. From City \u2022 Take a Frankston or Sandringham train and change at South Yarra. Allow extra travel time. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-CBE:"
+    ]
+  },
+  {
+    "id": "0bb68dcb-bd74-5693-a7f2-22e8e8539b97",
+    "first_seen": "2026-12-08T10:37:23.326422+00:00",
+    "header": "Planned Works",
+    "description": "Sunbury line services will operate as a shuttle service between Footscray and Sunbury from 8:30pm to last train tonight, while project works take place. Note: \u2022 No trains will be running through Arden, Parkville, State Library, Town Hall or Anzac stations. \u2022 Shuttle buses will operate between North Melbourne, Parkville and Arden. To Metro Tunnel \u2022 Take a Werribee/Williamstown train to North Melbourne. Change to a City Loop train to Melbourne Central and transfer to State Library. \u2022 Take a Werribee/Williamstown train to Flinders St and transfer to Town Hall. To City \u2022 Take a Werribee/Williamstown train to the City. From Metro Tunnel \u2022 From State Library, go to Melbourne Central and take a Frankston train to Southern Cross. Change to a Werribee/Williamstown train to Footscray. \u2022 From Town Hall, go to Flinders St and take a Werribee/Williamstown train to Footscray. From City \u2022 Take a Werribee/Williamstown train and change at Footscray. Allow extra travel time. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-SUY-R:",
+      "aus:vic:vic-02-SUY:"
+    ]
+  },
+  {
+    "id": "2515dcf8-b4d1-5967-8b68-7798acfd2631",
+    "first_seen": "2026-12-08T10:37:23.326422+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between Parliament and Macleod/Reservoir from 8:30pm to last train tonight, while maintenance and renewal works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-MDD-R:",
+      "aus:vic:vic-02-MDD:"
+    ]
+  },
+  {
+    "id": "e4708b17-f2c3-588e-a1a4-d3737506dd4a",
+    "first_seen": "2026-12-08T10:37:23.326422+00:00",
+    "header": "Planned Works",
+    "description": "Pakenham and Cranbourne line services will operate as a shuttle service between South Yarra and East Pakenham/Cranbourne from 8:30pm to last train tonight, while project works take place. Note: \u2022 No trains will be running through Arden, Parkville, State Library, Town Hall or Anzac stations. \u2022 Shuttle buses will operate between North Melbourne, Parkville and Arden. To Metro Tunnel \u2022 Take a Frankston train to Melbourne Central and transfer to State Library. \u2022 Take a Frankston or Sandringham train to Flinders St and transfer to Town Hall. To City \u2022 Take a Frankston or Sandringham train to the City. From Metro Tunnel \u2022 From State Library, go to Melbourne Central and take a Frankston train to South Yarra. \u2022 From Town Hall, go to Flinders St and take a Frankston or Sandringham train to South Yarra. From City \u2022 Take a Frankston or Sandringham train and change at South Yarra. Allow extra travel time. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-PKM:",
+      "aus:vic:vic-02-PKM-R:"
+    ]
+  },
+  {
+    "id": "875aa2da-86f3-546a-9e7b-a7b8d3b26187",
+    "first_seen": "2026-12-08T10:37:23.326422+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between Parliament and Macleod/Reservoir from 8:30pm to last train tonight, while maintenance and renewal works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-HBE:",
+      "aus:vic:vic-02-HBE-R:"
+    ]
+  },
+  {
+    "id": "ea9446c4-6895-53f4-899c-d29e56b547c2",
+    "first_seen": "2026-12-08T10:37:23.326422+00:00",
+    "header": "Planned Works",
+    "description": "All trains will run direct to/from Flinders Street, not via the City Loop from 9pm to last train tonight, while maintenance and renewal works take place.  From Southern Cross: Take a train from platforms 11,12 or 13 and change at Flinders St. To Southern Cross: Change at Flinders St and take a train from platform 10. To City Loop: Change at Richmond and take a train from platform 3. From City Loop: Take a train from platform 2 and change at Flinders St.  Allow extra travel time. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-LIL:"
+    ]
+  },
+  {
+    "id": "cca995af-a57f-5f1e-8f00-16dcc3a48119",
+    "first_seen": "2026-12-08T10:37:23.326422+00:00",
+    "header": "Planned Works",
+    "description": "All trains will run direct to/from Flinders Street, not via the City Loop from 9pm to last train tonight, while maintenance and renewal works take place.  From Southern Cross: Take a train from platforms 11,12 or 13 and change at Flinders St. To Southern Cross: Change at Flinders St and take a train from platform 10. To City Loop: Change at Richmond and take a train from platform 3. From City Loop: Take a train from platform 2 and change at Flinders St.  Allow extra travel time. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-BEG:"
+    ]
+  },
+  {
+    "id": "896496d7-07db-528e-92c6-89ef3056e631",
+    "first_seen": "2026-12-08T10:37:23.326422+00:00",
+    "header": "Planned Works",
+    "description": "All trains will run direct to/from Flinders Street, not via the City Loop from 9pm to last train tonight, while maintenance and renewal works take place.  From Southern Cross: Take a train from platforms 11,12 or 13 and change at Flinders St. To Southern Cross: Change at Flinders St and take a train from platform 10. To City Loop: Change at Richmond and take a train from platform 3. From City Loop: Take a train from platform 2 and change at Flinders St.  Allow extra travel time. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-ALM:"
+    ]
+  },
+  {
+    "id": "b1f1799d-7e21-5c6f-802e-22b80f25cf27",
+    "first_seen": "2026-12-08T10:37:23.326422+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 15 minutes due to a police request in the Carnegie area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-CBE:"
+    ]
+  },
+  {
+    "id": "46be0efc-d27c-51bd-ae16-df7791bb4163",
+    "first_seen": "2026-12-08T10:37:23.326422+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 15 minutes due to a police request in the Carnegie area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-SUY-R:",
+      "aus:vic:vic-02-SUY:"
+    ]
+  },
+  {
+    "id": "bca4df03-0f11-58c6-a0e4-45930f21ba07",
+    "first_seen": "2026-12-08T10:37:23.326422+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 15 minutes due to a police request in the Carnegie area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-PKM:",
+      "aus:vic:vic-02-PKM-R:"
+    ]
+  },
+  {
+    "id": "070a0d65-dbd5-5526-b556-4c99d6e10133",
+    "first_seen": "2026-12-08T10:37:23.326422+00:00",
+    "header": "Planned work: Sunbury services start and end at Footscray",
+    "description": "8.30pm to last service each night, Tuesday 8 December and Wednesday 9 December To Metro Tunnel All Sunbury Line trains will end at Footscray. Take a Werribee or Williamstown Line train to North Melbourne. Change to take a city loop train to Melbourne Central then transfer to State Library. Take a Werribee or Williamstown Line train to Flinders Street to transfer to Town Hall. To City All Sunbury Line trains will end at Footscray. Take a Werribee or Williamstown Line train to the city. From Metro Tunnel All Sunbury Line trains will start from Footscray. If at State Library, go to Melbourne Central and take a Frankston Line train to Southern Cross. Change to take a Werribee or Williamstown Line train to Footscray. If at Town Hall, go to Flinders Street and take a Werribee or Williamstown Line train to Footscray. From City All Sunbury Line trains will start from Footscray. Take a Werribee or Williamstown Line train and change at Footscray. \u00a0 Allow extra time to change trains.",
+    "effect": "MODIFIED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-SUY-R:",
+      "aus:vic:vic-02-SUY:"
+    ]
+  },
+  {
+    "id": "bba7f409-c6c6-51fe-82e5-016eb7f56d9d",
+    "first_seen": "2026-12-08T10:37:23.326422+00:00",
+    "header": "Planned work: Cranbourne and Pakenham services start and end at South Yarra",
+    "description": "8.30pm to last service each night, Tuesday 8 December and Wednesday 9 December To Metro Tunnel All Pakenham &amp; Cranbourne Line trains will end at South Yarra. Take a Frankston Line train to Melbourne Central to transfer to State Library. Take a Frankston or Sandringham Line train to Flinders Street to transfer to Town Hall. To City All Pakenham &amp; Cranbourne Line trains will end at South Yarra. Take a Frankston or Sandringham Line train to the city. From Metro Tunnel All Pakenham &amp; Cranbourne Line trains will start from South Yarra. If at State Library, go to Melbourne Central and take a Frankston Line train to South Yarra. If at Town Hall, go to Flinders Street and take a Frankston or Sandringham Line train to South Yarra. From City All Pakenham &amp; Cranbourne Line trains will start from South Yarra. Take a Frankston or Sandringham Line train and change at South Yarra. \u00a0 Allow extra time to change trains.",
+    "effect": "MODIFIED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-PKM:",
+      "aus:vic:vic-02-PKM-R:",
+      "aus:vic:vic-02-CBE:"
+    ]
+  },
+  {
     "id": "2e1555b7-f6df-5081-9c37-eb6a6834dae7",
     "first_seen": "2026-12-08T06:00:47.637938+00:00",
     "header": "Minor Delay",
