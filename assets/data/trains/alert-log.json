@@ -1,5 +1,26 @@
 [
   {
+    "id": "fea0e97c-80f5-5d67-a258-014d2bb849da",
+    "first_seen": "2026-12-08T22:17:12.424473+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes after a police request in the Watergardens-Diggers Rest area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-SUY-R:",
+      "aus:vic:vic-02-SUY:"
+    ]
+  },
+  {
+    "id": "3f897135-bd67-5a84-af6b-ff26f680fb75",
+    "first_seen": "2026-12-08T22:17:12.424473+00:00",
+    "header": "Planned work: Essendon Station car space closure",
+    "description": "7am Wednesday 9 December to 4pm Friday 11 December Up to 5 spaces in the Essendon Station carpark are closed, due to maintenance works. For your safety, please observe any signage and instructions in place during this time.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-CGB:"
+    ]
+  },
+  {
     "id": "8ca27cc3-86a6-5ed1-b1e1-0e39a1e0a60a",
     "first_seen": "2026-12-08T10:37:23.326422+00:00",
     "header": "Planned Works",
