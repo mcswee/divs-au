@@ -1,5 +1,27 @@
 [
   {
+    "id": "2e1555b7-f6df-5081-9c37-eb6a6834dae7",
+    "first_seen": "2026-12-08T06:00:47.637938+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes now clearing after a police request in the Mordialloc area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-FKN:",
+      "aus:vic:vic-02-FKN-R:"
+    ]
+  },
+  {
+    "id": "5105dda6-7f3b-5467-827c-57a43d41da02",
+    "first_seen": "2026-12-08T06:00:47.637938+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 15 minutes due to a trespasser in the Gowrie area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-UFD:",
+      "aus:vic:vic-02-UFD-R:"
+    ]
+  },
+  {
     "id": "7ccea0a4-856a-5a1c-8776-b869636217d7",
     "first_seen": "2026-12-07T21:38:55.835760+00:00",
     "header": "Minor Delay",
