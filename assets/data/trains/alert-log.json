@@ -1,5 +1,99 @@
 [
   {
+    "id": "5e8ab6dd-8aba-5200-8b24-0634b31d2ffc",
+    "first_seen": "2026-12-09T10:48:35.023092+00:00",
+    "header": "Planned Works",
+    "description": "Pakenham and Cranbourne line services will operate as a shuttle service between South Yarra and East Pakenham/Cranbourne from 8:30pm to last train tonight, while project works take place. Note: \u2022 No trains will be running through Arden, Parkville, State Library, Town Hall or Anzac stations. \u2022 Shuttle buses will operate between North Melbourne, Parkville and Arden. To Metro Tunnel \u2022 Take a Frankston train to Melbourne Central and transfer to State Library. \u2022 Take a Frankston or Sandringham train to Flinders St and transfer to Town Hall. To City \u2022 Take a Frankston or Sandringham train to the City. From Metro Tunnel \u2022 From State Library, go to Melbourne Central and take a Frankston train to South Yarra. \u2022 From Town Hall, go to Flinders St and take a Frankston or Sandringham train to South Yarra. From City \u2022 Take a Frankston or Sandringham train and change at South Yarra. Allow extra travel time. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-CBE:"
+    ]
+  },
+  {
+    "id": "255afaff-7340-5f76-8265-8c50f627ef9e",
+    "first_seen": "2026-12-09T10:48:35.023092+00:00",
+    "header": "Planned Works",
+    "description": "Sunbury line services will operate as a shuttle service between Footscray and Sunbury from 8:30pm to last train tonight, while project works take place. Note: \u2022 No trains will be running through Arden, Parkville, State Library, Town Hall or Anzac stations. \u2022 Shuttle buses will operate between North Melbourne, Parkville and Arden. To Metro Tunnel \u2022 Take a Werribee/Williamstown train to North Melbourne. Change to a City Loop train to Melbourne Central and transfer to State Library. \u2022 Take a Werribee/Williamstown train to Flinders St and transfer to Town Hall. To City \u2022 Take a Werribee/Williamstown train to the City. From Metro Tunnel \u2022 From State Library, go to Melbourne Central and take a Frankston train to Southern Cross. Change to a Werribee/Williamstown train to Footscray. \u2022 From Town Hall, go to Flinders St and take a Werribee/Williamstown train to Footscray. From City \u2022 Take a Werribee/Williamstown train and change at Footscray. Allow extra travel time. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-SUY-R:",
+      "aus:vic:vic-02-SUY:"
+    ]
+  },
+  {
+    "id": "49f0db27-327f-5e7a-afa8-4ae7faf55187",
+    "first_seen": "2026-12-09T10:48:35.023092+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between Parliament and Macleod/Reservoir from 8:30pm to last train tonight, while maintenance and renewal works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-HBE:",
+      "aus:vic:vic-02-HBE-R:"
+    ]
+  },
+  {
+    "id": "895df7c6-2132-5e3a-9700-3fbaa16be3cc",
+    "first_seen": "2026-12-09T10:48:35.023092+00:00",
+    "header": "Planned Works",
+    "description": "Pakenham and Cranbourne line services will operate as a shuttle service between South Yarra and East Pakenham/Cranbourne from 8:30pm to last train tonight, while project works take place. Note: \u2022 No trains will be running through Arden, Parkville, State Library, Town Hall or Anzac stations. \u2022 Shuttle buses will operate between North Melbourne, Parkville and Arden. To Metro Tunnel \u2022 Take a Frankston train to Melbourne Central and transfer to State Library. \u2022 Take a Frankston or Sandringham train to Flinders St and transfer to Town Hall. To City \u2022 Take a Frankston or Sandringham train to the City. From Metro Tunnel \u2022 From State Library, go to Melbourne Central and take a Frankston train to South Yarra. \u2022 From Town Hall, go to Flinders St and take a Frankston or Sandringham train to South Yarra. From City \u2022 Take a Frankston or Sandringham train and change at South Yarra. Allow extra travel time. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-PKM:",
+      "aus:vic:vic-02-PKM-R:"
+    ]
+  },
+  {
+    "id": "08c2fdac-a42b-5d73-b674-e7186ab38029",
+    "first_seen": "2026-12-09T10:48:35.023092+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between Parliament and Macleod/Reservoir from 8:30pm to last train tonight, while maintenance and renewal works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-MDD-R:",
+      "aus:vic:vic-02-MDD:"
+    ]
+  },
+  {
+    "id": "b33beeba-8138-5f9b-9ccd-4fb3aadf795c",
+    "first_seen": "2026-12-09T10:48:35.023092+00:00",
+    "header": "Planned Works",
+    "description": "All trains will run direct to/from Flinders Street, not via the City Loop from 9pm to last train tonight, while maintenance and renewal works take place.  From Southern Cross: Take a train from platforms 11,12 or 13 and change at Flinders St. To Southern Cross: Change at Flinders St and take a train from platform 10. To City Loop: Change at Richmond and take a train from platform 3. From City Loop: Take a train from platform 2 and change at Flinders St.  Allow extra travel time. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-BEG:"
+    ]
+  },
+  {
+    "id": "d864266d-22de-5973-8910-9e9359b55d54",
+    "first_seen": "2026-12-09T10:48:35.023092+00:00",
+    "header": "Planned Works",
+    "description": "All trains will run direct to/from Flinders Street, not via the City Loop from 9pm to last train tonight, while maintenance and renewal works take place.  From Southern Cross: Take a train from platforms 11,12 or 13 and change at Flinders St. To Southern Cross: Change at Flinders St and take a train from platform 10. To City Loop: Change at Richmond and take a train from platform 3. From City Loop: Take a train from platform 2 and change at Flinders St.  Allow extra travel time. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-LIL:"
+    ]
+  },
+  {
+    "id": "9c1eb10a-7552-5a2d-864e-a54c467f202d",
+    "first_seen": "2026-12-09T10:48:35.023092+00:00",
+    "header": "Planned Works",
+    "description": "All trains will run direct to/from Flinders Street, not via the City Loop from 9pm to last train tonight, while maintenance and renewal works take place.  From Southern Cross: Take a train from platforms 11,12 or 13 and change at Flinders St. To Southern Cross: Change at Flinders St and take a train from platform 10. To City Loop: Change at Richmond and take a train from platform 3. From City Loop: Take a train from platform 2 and change at Flinders St.  Allow extra travel time. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-ALM:"
+    ]
+  },
+  {
+    "id": "0246aa5c-2547-5d75-a0b1-f9c77fc1eb58",
+    "first_seen": "2026-12-09T10:48:35.023092+00:00",
+    "header": "Suspended",
+    "description": "Buses replace trains between Darling and Glen Waverley due to emergency services attending to a serious incident.  Replacement buses are in operation. Allow an extra 45 minutes for your journey. A train service will operate between Flinders Street and Darling, with delays to the service  Check information displays and listen for announcements.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-GWY:"
+    ]
+  },
+  {
     "id": "fea0e97c-80f5-5d67-a258-014d2bb849da",
     "first_seen": "2026-12-08T22:17:12.424473+00:00",
     "header": "Minor Delay",
