@@ -1,9 +1,9 @@
 /* 0. COLOR VARIABLES */
 :root {
   /* Branding */
-  --brand-main: #363;
-  --brand-accent: #484;
-  --brand-highlight: #eef8ee;
+  --brand-main: #1f3f1f;
+  --brand-accent: #2f5f2f;
+  --brand-highlight: #eef4ee;
 
   /* Surface */
   --bg-main: #f0f0f0;
