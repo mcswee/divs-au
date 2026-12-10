@@ -1,5 +1,16 @@
 [
   {
+    "id": "204eb61c-3dd0-5b13-b425-bb6391185b40",
+    "first_seen": "2026-12-10T07:26:53.118494+00:00",
+    "header": "Planned work: West Footscray Station car space closures",
+    "description": "2pm Thursday 10 December to 12am Monday 14 December All car spaces within the Sunshine Road station car park, will close to facilitate replacement bus operations.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-SUY-R:",
+      "aus:vic:vic-02-SUY:"
+    ]
+  },
+  {
     "id": "5e8ab6dd-8aba-5200-8b24-0634b31d2ffc",
     "first_seen": "2026-12-09T10:48:35.023092+00:00",
     "header": "Planned Works",
