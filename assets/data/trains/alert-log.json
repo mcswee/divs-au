@@ -1,5 +1,59 @@
 [
   {
+    "id": "39e6b189-561f-50a5-a163-db1d602cd9d7",
+    "first_seen": "2026-12-11T14:37:04.121855+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between West Footscray and Watergardens from 11:30pm Friday 11 December to last train Sunday 13 December, while Melbourne Airport Rail works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-SUY:",
+      "aus:vic:vic-02-SUY-R:"
+    ]
+  },
+  {
+    "id": "1e32f832-a8c5-5a37-8b9d-350496dcd9f3",
+    "first_seen": "2026-12-11T14:37:04.121855+00:00",
+    "header": "Planned work: Trains run direct to and from Flinders Street, not via the City Loop",
+    "description": "9pm Friday 11 December to last service Sunday 13 December\u00a0 \u00a0 To City Loop  Change at Southern Cross or Flinders Street and take a City Circle Bus. From City Loop  Take a train from Platform 2 and change at either Southern Cross or Flinders Street.",
+    "effect": "MODIFIED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-CGB:"
+    ]
+  },
+  {
+    "id": "c6855ae0-d7ac-5551-a048-84f7348a36ab",
+    "first_seen": "2026-12-11T14:37:04.121855+00:00",
+    "header": "Planned work: Buses replace trains between West Footscray and Watergardens",
+    "description": "11.30pm Friday 11 December to last service Sunday 13 December",
+    "effect": "MODIFIED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-SUY:",
+      "aus:vic:vic-02-SUY-R:"
+    ]
+  },
+  {
+    "id": "0e647a4b-51a6-5f49-8c98-1dd93319f757",
+    "first_seen": "2026-12-11T14:37:04.121855+00:00",
+    "header": "Planned work: Buses replace trains between North Melbourne and Upfield",
+    "description": "8.30pm Friday 11 December to last service Sunday 13 December",
+    "effect": "MODIFIED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-UFD-R:",
+      "aus:vic:vic-02-UFD:"
+    ]
+  },
+  {
+    "id": "cf267d33-230a-54c3-9930-a09b750c99a1",
+    "first_seen": "2026-12-11T14:37:04.121855+00:00",
+    "header": "Planned work: Weekend works between North Melbourne and Upfield",
+    "description": "9pm Friday 11 December to 4am Monday 14 December\u00a0  To improve the safety and efficiency of Melbourne\u2019s metropolitan rail network, critical safety works will be undertaken along the Upfield Line. These critical safety works form part of Metro\u2019s annual works program to maintain and renew the rail network.  What to expect:  medium to high level construction noise during the set up and use of the heavy machinery rail grinding works that will cause a short-term immediate increase in noise once completed, that will decrease over time increased noise, dust and local traffic in the works area or the rail corridor traffic management in place, as required.  Every effort will be made to carry out these works with respect for our valued neighbours. Works may be subject to change due to weather conditions and operational requirements.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-UFD-R:",
+      "aus:vic:vic-02-UFD:"
+    ]
+  },
+  {
     "id": "94c50cca-e83f-5b32-80ae-4852acde07b4",
     "first_seen": "2026-12-11T09:00:32.598499+00:00",
     "header": "Planned Works",
