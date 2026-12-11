@@ -1,5 +1,59 @@
 [
   {
+    "id": "94c50cca-e83f-5b32-80ae-4852acde07b4",
+    "first_seen": "2026-12-11T09:00:32.598499+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between North Melbourne and Upfield from 8:30pm Friday 11 December to last train Sunday 13 December, while maintenance and renewal works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-UFD:",
+      "aus:vic:vic-02-UFD-R:"
+    ]
+  },
+  {
+    "id": "9b2e586a-d000-5bb9-a3f4-bfb1e9ad5a31",
+    "first_seen": "2026-12-11T09:00:32.598499+00:00",
+    "header": "Planned Works",
+    "description": "All trains will run direct to/from Flinders Street, via Southern Cross and not via the City Loop from 9pm Friday 11 December to last train Sunday 13 December, while maintenance and renewal works take place.  To City Loop: Change at Southern Cross or Flinders St and take a City Circle bus. From City Loop: Take a train from platform 2 and change at Flinders St or Southern Cross.  Allow extra travel time. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-CGB:"
+    ]
+  },
+  {
+    "id": "e4a7e583-6ce1-5062-8322-0ad154fa9d05",
+    "first_seen": "2026-12-11T09:00:32.598499+00:00",
+    "header": "Planned work: Fawkner Station carpark closure",
+    "description": "8pm Friday 11 December to 9pm Saturday 13 December Up to 90 spaces in the Fawkner Station carpark will be closed, due to maintenance works. For your safety, please observe any signage and instructions in place during this time.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-UFD:",
+      "aus:vic:vic-02-UFD-R:"
+    ]
+  },
+  {
+    "id": "25b9c179-1d30-5db9-95ce-964b5b26669f",
+    "first_seen": "2026-12-11T09:00:32.598499+00:00",
+    "header": "Planned work: Sunshine Station car space closures",
+    "description": "Friday 11 December to 12am Monday 14 December Approximately 40 car spaces within the Station Place car park will close for project works. All car spaces in the City Place station car park will close to facilitate replacement bus operations.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-SUY-R:",
+      "aus:vic:vic-02-SUY:"
+    ]
+  },
+  {
+    "id": "b9d4f100-a288-5bb8-91fa-fc77d4ae645f",
+    "first_seen": "2026-12-11T09:00:32.598499+00:00",
+    "header": "Planned work: Merlynston Station car space closure",
+    "description": "3am Friday 11 December to 3am Monday 14 December Up to 30 spaces in the Merlynston Station carpark are closed, due to maintenance works. For your safety, please observe any signage and instructions in place during this time.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-UFD:",
+      "aus:vic:vic-02-UFD-R:"
+    ]
+  },
+  {
     "id": "204eb61c-3dd0-5b13-b425-bb6391185b40",
     "first_seen": "2026-12-10T07:26:53.118494+00:00",
     "header": "Planned work: West Footscray Station car space closures",
