@@ -1,5 +1,15 @@
 [
   {
+    "id": "d06b1abd-59d6-536f-877e-c4f46e43d828",
+    "first_seen": "2026-12-12T09:16:32.412293+00:00",
+    "header": "Suspended",
+    "description": "Buses replace trains between Frankston and Stony Point due to a train fault.  Replacement buses are in operation. Allow an extra 30 minutes for your journey. A train service will operate between Frankston and Flinders Street, with delays to the service  Check information displays and listen for announcements.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-STY:"
+    ]
+  },
+  {
     "id": "39e6b189-561f-50a5-a163-db1d602cd9d7",
     "first_seen": "2026-12-11T14:37:04.121855+00:00",
     "header": "Planned Works",
