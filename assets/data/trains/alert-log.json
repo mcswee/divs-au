@@ -1,5 +1,27 @@
 [
   {
+    "id": "30d7ae85-2822-5247-9846-a6ed560c34d5",
+    "first_seen": "2026-12-12T14:26:16.249858+00:00",
+    "header": "Major Delay",
+    "description": "Delays over 60 minutes after an earlier track fault in the Clifton Hill area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-MDD-R:",
+      "aus:vic:vic-02-MDD:"
+    ]
+  },
+  {
+    "id": "0ef51b9c-6796-57dd-b42e-006ed62b34c0",
+    "first_seen": "2026-12-12T14:26:16.249858+00:00",
+    "header": "Major Delay",
+    "description": "Delays over 60 minutes after an earlier track fault in the Clifton Hill area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-HBE:",
+      "aus:vic:vic-02-HBE-R:"
+    ]
+  },
+  {
     "id": "d06b1abd-59d6-536f-877e-c4f46e43d828",
     "first_seen": "2026-12-12T09:16:32.412293+00:00",
     "header": "Suspended",
