@@ -1,5 +1,49 @@
 [
   {
+    "id": "64cf28b9-77f5-5590-98f6-aa14b109cdbf",
+    "first_seen": "2026-12-13T21:12:43.956212+00:00",
+    "header": "Planned work: Essendon Station car space closure",
+    "description": "7am to 4pm, Monday 14 December Up to 5 spaces in the Essendon Station carpark are closed, due to maintenance works. For your safety, please observe any signage and instructions in place during this time.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-CGB:"
+    ]
+  },
+  {
+    "id": "b8e4fe2d-0f5c-52bb-b359-2719ea4fd65d",
+    "first_seen": "2026-12-13T21:12:43.956212+00:00",
+    "header": "Planned work: Night works between Heatherdale and Ringwood",
+    "description": "11.50pm to 4am each night, Sunday 13 December to Wednesday 16 December  To improve the safety and efficiency of Melbourne\u2019s metropolitan rail network, critical safety works will be undertaken along the Belgrave and Lilydale lines. These critical safety works form part of Metro\u2019s annual works program to maintain and renew the rail network.  What to expect:  medium to high level construction noise during the set up and use of the heavy machinery rail grinding works that will cause a short-term immediate increase in noise once completed, that will decrease over time increased noise, dust and local traffic in the works area or the rail corridor traffic management in place, as required.  Every effort will be made to carry out these works with respect for our valued neighbours. Works may be subject to change due to weather conditions and operational requirements.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-BEG:",
+      "aus:vic:vic-02-LIL:"
+    ]
+  },
+  {
+    "id": "0c3c417a-0131-5098-9c08-394375f05617",
+    "first_seen": "2026-12-13T21:12:43.956212+00:00",
+    "header": "Planned work: Frankston Station car space closure",
+    "description": "7am Monday 14 December to 5pm Thursday 17 December Up to 10 spaces in the Frankston Station carpark are closed, due to maintenance works. For your safety, please observe any signage and instructions in place during this time.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-FKN:",
+      "aus:vic:vic-02-FKN-R:"
+    ]
+  },
+  {
+    "id": "3e75db74-e6fb-5778-a50d-b01f62728b4c",
+    "first_seen": "2026-12-13T21:12:43.956212+00:00",
+    "header": "Planned work: Murrumbeena Station car space closures",
+    "description": "6am Monday 14 December to 5pm Monday 21 December Due to project works, 65 car spaces in the Neerim Road car park will temporarily close. During this time, station car park access is via Railway Parade only.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-PKM-R:",
+      "aus:vic:vic-02-CBE:",
+      "aus:vic:vic-02-PKM:"
+    ]
+  },
+  {
     "id": "7be28b93-9a59-5e26-bcb7-5afd58b5391e",
     "first_seen": "2026-12-13T07:24:47.246595+00:00",
     "header": "Minor Delay",
