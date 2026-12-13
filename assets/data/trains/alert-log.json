@@ -1,5 +1,16 @@
 [
   {
+    "id": "7be28b93-9a59-5e26-bcb7-5afd58b5391e",
+    "first_seen": "2026-12-13T07:24:47.246595+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 15 minutes now clearing after an earlier operational issue in the Clayton area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-SUY-R:",
+      "aus:vic:vic-02-SUY:"
+    ]
+  },
+  {
     "id": "05f1b0bd-a829-5c4d-828a-e1ece54c040b",
     "first_seen": "2026-12-13T05:42:51.304929+00:00",
     "header": "Major Delay",
