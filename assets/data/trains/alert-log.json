@@ -1,5 +1,105 @@
 [
   {
+    "id": "03813fcf-775d-5759-8a9c-58fb51e7fcea",
+    "first_seen": "2026-12-14T13:32:21.958198+00:00",
+    "header": "Planned work: Buses replace trains between North Melbourne and Newport",
+    "description": "9.30pm to last service each night, Monday 14 December and Tuesday 15 December",
+    "effect": "MODIFIED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-WIL:",
+      "aus:vic:vic-02-WER-R:",
+      "aus:vic:vic-02-WIL-R:",
+      "aus:vic:vic-02-WER:"
+    ]
+  },
+  {
+    "id": "dd68736f-424c-503b-9507-d5b67d174318",
+    "first_seen": "2026-12-14T13:32:21.958198+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between North Melbourne, Newport and Werribee from 10pm to last train tonight, while project and urgent works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-WER-R:",
+      "aus:vic:vic-02-WER:"
+    ]
+  },
+  {
+    "id": "5ac5d51e-0d00-5ce8-8874-b3fa9bf16d53",
+    "first_seen": "2026-12-14T13:32:21.958198+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between North Melbourne, Newport and Werribee from 10pm to last train tonight, while project and urgent works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-WIL:",
+      "aus:vic:vic-02-WIL-R:"
+    ]
+  },
+  {
+    "id": "326bddef-a747-5b4c-b363-d2b3903bd54b",
+    "first_seen": "2026-12-14T13:32:21.958198+00:00",
+    "header": "Major Delay",
+    "description": "Delays up to 45 minutes now clearing after a police request in the Oakleigh area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-CBE:"
+    ]
+  },
+  {
+    "id": "22bcea4c-866f-5154-8605-99c8ca3ef689",
+    "first_seen": "2026-12-14T13:32:21.958198+00:00",
+    "header": "Major Delay",
+    "description": "Delays up to 45 minutes now clearing after a police request in the Oakleigh area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-PKM-R:",
+      "aus:vic:vic-02-PKM:"
+    ]
+  },
+  {
+    "id": "f651f895-ba2c-5e5a-b709-1262ae2903f5",
+    "first_seen": "2026-12-14T13:32:21.958198+00:00",
+    "header": "Major Delay",
+    "description": "Delays up to 45 minutes now clearing after a police request in the Oakleigh area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-SUY:",
+      "aus:vic:vic-02-SUY-R:"
+    ]
+  },
+  {
+    "id": "0576f99f-0473-533e-9a06-66e9b3724221",
+    "first_seen": "2026-12-14T13:32:21.958198+00:00",
+    "header": "Planned work: Buses replace trains from Newport to Werribee",
+    "description": "11.50pm to last service each night, Monday 14 December to Wednesday 16 December",
+    "effect": "MODIFIED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-WER-R:",
+      "aus:vic:vic-02-WER:"
+    ]
+  },
+  {
+    "id": "5fe2a99e-b7e5-5340-b012-2efe32f5925e",
+    "first_seen": "2026-12-14T13:32:21.958198+00:00",
+    "header": "Planned work: Night works between Moorabbin and Frankston",
+    "description": "9pm to 4am each night, Monday 14 December to Wednesday 16 December  To improve the safety and efficiency of Melbourne\u2019s metropolitan rail network, critical safety works will be undertaken along the Frankston Line. These critical safety works form part of Metro\u2019s annual works program to maintain and renew the rail network.  What to expect:  medium to high level construction noise during the set up and use of the heavy machinery rail grinding works that will cause a short-term immediate increase in noise once completed, that will decrease over time increased noise, dust and local traffic in the works area or the rail corridor traffic management in place, as required.  Every effort will be made to carry out these works with respect for our valued neighbours. Works may be subject to change due to weather conditions and operational requirements.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-FKN-R:",
+      "aus:vic:vic-02-FKN:"
+    ]
+  },
+  {
+    "id": "f996141f-029c-52ab-a3de-21203056e091",
+    "first_seen": "2026-12-14T13:32:21.958198+00:00",
+    "header": "Planned work: Buses replace trains between Moorabbin and Frankston",
+    "description": "7.45pm to last service each night, Monday 14 December to Wednesday 16 December",
+    "effect": "MODIFIED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-FKN-R:",
+      "aus:vic:vic-02-FKN:"
+    ]
+  },
+  {
     "id": "0837b065-e2f6-5e87-bb9a-7755385483a2",
     "first_seen": "2026-12-14T07:31:01.996126+00:00",
     "header": "Minor Delay",
