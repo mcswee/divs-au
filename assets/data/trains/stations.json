@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T22:18:49.823574",
+  "generated": "2026-12-14T05:31:15.988594",
   "groups": {
     "frankston": "Frankston / Stony Point",
     "burnley": "Burnley",
@@ -645,7 +645,6 @@
       "id": "vic:rail:EPH",
       "name": "East Pakenham",
       "groups": [
-        "vline",
         "yarra"
       ]
     },
@@ -759,13 +758,6 @@
       ]
     },
     {
-      "id": "vic:rail:RCE",
-      "name": "Flemington Racecourse",
-      "groups": [
-        "showgrounds"
-      ]
-    },
-    {
       "id": "vic:rail:FSS",
       "name": "Flinders Street",
       "groups": [
@@ -774,7 +766,6 @@
         "clifton_hill",
         "frankston",
         "northern",
-        "showgrounds",
         "vline"
       ]
     },
@@ -1483,7 +1474,6 @@
       "groups": [
         "bayside",
         "northern",
-        "showgrounds",
         "vline"
       ]
     },
@@ -1645,7 +1635,8 @@
         "bayside",
         "burnley",
         "frankston",
-        "vline"
+        "vline",
+        "yarra"
       ]
     },
     {
@@ -1803,13 +1794,6 @@
       ]
     },
     {
-      "id": "vic:rail:SGS",
-      "name": "Showgrounds",
-      "groups": [
-        "showgrounds"
-      ]
-    },
-    {
       "id": "vic:rail:SVE",
       "name": "Somerville",
       "groups": [
@@ -1855,7 +1839,6 @@
         "clifton_hill",
         "frankston",
         "northern",
-        "showgrounds",
         "vline"
       ]
     },
