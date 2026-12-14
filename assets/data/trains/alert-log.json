@@ -1,5 +1,47 @@
 [
   {
+    "id": "0837b065-e2f6-5e87-bb9a-7755385483a2",
+    "first_seen": "2026-12-14T07:31:01.996126+00:00",
+    "header": "Minor Delay",
+    "description": "Trains are resuming between Westall and Dandenong after after emergency services attended to a serious incident. First trains to resume will be:  The 5:11pm Arden to Cranbourne. The 5:31pm East Pakenham to Arden.  Replacement buses may supplement train services as we restore the regular frequency. We anticipate delays as we recover the timetable. Check information displays and listen for announcements.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-CBE:"
+    ]
+  },
+  {
+    "id": "d761a0af-fbe9-5fd5-91ed-1a7678abddd9",
+    "first_seen": "2026-12-14T07:31:01.996126+00:00",
+    "header": "Minor Delay",
+    "description": "Trains are resuming between Westall and Dandenong after after emergency services attended to a serious incident. First trains to resume will be:  The 5:11pm Arden to Cranbourne. The 5:31pm East Pakenham to Arden.  Replacement buses may supplement train services as we restore the regular frequency. We anticipate delays as we recover the timetable. Check information displays and listen for announcements.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-PKM:",
+      "aus:vic:vic-02-PKM-R:"
+    ]
+  },
+  {
+    "id": "cd6bf77b-9de7-5ed1-b74b-0acf96aac741",
+    "first_seen": "2026-12-14T07:31:01.996126+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes now clearing after an earlier train fault in the Pascoe Vale and Broadmeadows area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-CGB:"
+    ]
+  },
+  {
+    "id": "51671033-6d2c-5728-bc5a-5551d43bc8a8",
+    "first_seen": "2026-12-14T07:31:01.996126+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between Moorabbin and Frankston from 7:45pm to last train tonight, while maintenance and renewal works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-FKN-R:",
+      "aus:vic:vic-02-FKN:"
+    ]
+  },
+  {
     "id": "64cf28b9-77f5-5590-98f6-aa14b109cdbf",
     "first_seen": "2026-12-13T21:12:43.956212+00:00",
     "header": "Planned work: Essendon Station car space closure",
