@@ -1,5 +1,26 @@
 [
   {
+    "id": "ff49ac8d-27ad-56b5-a305-9f8ed4b5cdf7",
+    "first_seen": "2026-12-15T13:46:31.188838+00:00",
+    "header": "Suspended",
+    "description": "Buses replace trains between Dandenong and Westall due to fire brigade request.  Replacement buses are in operation. Allow an extra 30 minutes for your journey. A train service will operate between Flinders Street and Westall, and between Dandenong and Cranbourne/Pakenham, with delays to the service  Check information displays and listen for announcements.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-PKM:",
+      "aus:vic:vic-02-PKM-R:"
+    ]
+  },
+  {
+    "id": "3b3cf44c-0340-55b5-9104-560d08cf41cb",
+    "first_seen": "2026-12-15T13:46:31.188838+00:00",
+    "header": "Suspended",
+    "description": "Buses replace trains between Dandenong and Westall due to fire brigade request.  Replacement buses are in operation. Allow an extra 30 minutes for your journey. A train service will operate between Flinders Street and Westall, and between Dandenong and Cranbourne/Pakenham, with delays to the service  Check information displays and listen for announcements.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-CBE:"
+    ]
+  },
+  {
     "id": "0f2d3dfb-9cd5-5f3d-8af7-2cf4c98804c2",
     "first_seen": "2026-12-15T11:17:04.200127+00:00",
     "header": "Planned Works",
