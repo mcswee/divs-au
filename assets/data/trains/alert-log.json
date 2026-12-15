@@ -1,5 +1,38 @@
 [
   {
+    "id": "0f2d3dfb-9cd5-5f3d-8af7-2cf4c98804c2",
+    "first_seen": "2026-12-15T11:17:04.200127+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between Moorabbin and Frankston from 7:45pm to last train tonight, while maintenance and renewal works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-FKN:",
+      "aus:vic:vic-02-FKN-R:"
+    ]
+  },
+  {
+    "id": "6e6448f9-97ee-5daa-bfab-48771821f7a3",
+    "first_seen": "2026-12-15T11:17:04.200127+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between North Melbourne, Newport and Werribee from 10pm to last train tonight, while project and urgent works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-WER-R:",
+      "aus:vic:vic-02-WER:"
+    ]
+  },
+  {
+    "id": "965a061a-2807-562a-bfc7-f3cca98df6e7",
+    "first_seen": "2026-12-15T11:17:04.200127+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between North Melbourne, Newport and Werribee from 10pm to last train tonight, while project and urgent works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-WIL-R:",
+      "aus:vic:vic-02-WIL:"
+    ]
+  },
+  {
     "id": "03813fcf-775d-5759-8a9c-58fb51e7fcea",
     "first_seen": "2026-12-14T13:32:21.958198+00:00",
     "header": "Planned work: Buses replace trains between North Melbourne and Newport",
