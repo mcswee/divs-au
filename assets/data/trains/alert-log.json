@@ -1,5 +1,48 @@
 [
   {
+    "id": "7ee60a7b-5a2f-5280-83a4-c78903439e60",
+    "first_seen": "2026-12-16T08:25:06.906269+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between Moorabbin and Frankston from 7:45pm to last train tonight, while maintenance and renewal works take place. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-FKN:",
+      "aus:vic:vic-02-FKN-R:"
+    ]
+  },
+  {
+    "id": "2678c00f-dc09-52dd-b929-295add49d600",
+    "first_seen": "2026-12-16T08:25:06.906269+00:00",
+    "header": "Major Delay",
+    "description": "Delays over 60 minutes now clearing after a police request in the Clayton area.  Select services may terminate/originate at intermediate stations.  Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-CBE:"
+    ]
+  },
+  {
+    "id": "402bff68-019a-5770-93c1-065e15dc29e5",
+    "first_seen": "2026-12-16T08:25:06.906269+00:00",
+    "header": "Major Delay",
+    "description": "Delays over 60 minutes now clearing after a police request in the Clayton area.  Select services may terminate/originate at intermediate stations.  Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-PKM-R:",
+      "aus:vic:vic-02-PKM:"
+    ]
+  },
+  {
+    "id": "e4e255b9-79eb-5079-89c9-b2e15995abe9",
+    "first_seen": "2026-12-16T08:25:06.906269+00:00",
+    "header": "Major Delay",
+    "description": "Delays over 60 minutes now clearing after a police request in the Clayton area.  Select services may terminate/originate at intermediate stations.  Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-SUY-R:",
+      "aus:vic:vic-02-SUY:"
+    ]
+  },
+  {
     "id": "98d283f1-4618-5a8c-b0c6-b55a36790c2b",
     "first_seen": "2026-12-16T05:10:37.494240+00:00",
     "header": "Minor Delay",
