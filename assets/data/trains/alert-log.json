@@ -1,5 +1,16 @@
 [
   {
+    "id": "98d283f1-4618-5a8c-b0c6-b55a36790c2b",
+    "first_seen": "2026-12-16T05:10:37.494240+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes due to a track fault in the Frankston area.  Select services may terminate/originate at intermediate stations.  Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-FKN-R:",
+      "aus:vic:vic-02-FKN:"
+    ]
+  },
+  {
     "id": "ff49ac8d-27ad-56b5-a305-9f8ed4b5cdf7",
     "first_seen": "2026-12-15T13:46:31.188838+00:00",
     "header": "Suspended",
