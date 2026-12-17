@@ -1,5 +1,16 @@
 [
   {
+    "id": "4b5e93bf-eb68-554e-87f6-db0c98c933b9",
+    "first_seen": "2026-12-17T11:52:57.800441+00:00",
+    "header": "Suspended",
+    "description": "Buses replace trains between Newport and Williamstown due to an external power fault.  Replacement buses have been ordered, however will take over 60 minutes to arrive A train service will operate between Flinders Street and Newport, with delays to the service Allow extra travel time  Check information displays and listen for announcements.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-WIL:",
+      "aus:vic:vic-02-WIL-R:"
+    ]
+  },
+  {
     "id": "7ee60a7b-5a2f-5280-83a4-c78903439e60",
     "first_seen": "2026-12-16T08:25:06.906269+00:00",
     "header": "Planned Works",
