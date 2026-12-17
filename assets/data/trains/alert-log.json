@@ -1,5 +1,15 @@
 [
   {
+    "id": "873ab69c-46aa-56a7-bf9b-c4db1dbed460",
+    "first_seen": "2026-12-17T21:54:24.599509+00:00",
+    "header": "Planned work: Essendon Station car space closure",
+    "description": "7am to 4pm, Friday 18 December Up to 10 spaces in the Essendon Station carpark are closed, due to maintenance works. For your safety, please observe any signage and instructions in place during this time.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-CGB:"
+    ]
+  },
+  {
     "id": "4b5e93bf-eb68-554e-87f6-db0c98c933b9",
     "first_seen": "2026-12-17T11:52:57.800441+00:00",
     "header": "Suspended",
