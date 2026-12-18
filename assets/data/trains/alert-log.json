@@ -1,5 +1,26 @@
 [
   {
+    "id": "f33af147-ce1f-538e-b074-5a98c29c7217",
+    "first_seen": "2026-12-18T04:52:43.586264+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes now clearing after an earlier trespasser in the Gardenvale area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-SHM:"
+    ]
+  },
+  {
+    "id": "f41e73ef-81aa-53f9-8f86-b3300e2bc231",
+    "first_seen": "2026-12-18T04:52:43.586264+00:00",
+    "header": "Other Information",
+    "description": "All services will run direct From Richmond to Flinders Street, not via the City Loop until further notice, due to a train fault in the Southern Cross area.",
+    "effect": "MODIFIED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-FKN:",
+      "aus:vic:vic-02-FKN-R:"
+    ]
+  },
+  {
     "id": "6ff2f782-90b5-5932-a605-26f960d829c8",
     "first_seen": "2026-12-18T01:17:58.269640+00:00",
     "header": "Minor Delay",
