@@ -1,5 +1,16 @@
 [
   {
+    "id": "085a36da-e0b2-5c49-88f5-fee482483353",
+    "first_seen": "2026-12-18T11:03:50.642009+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 15 minutes due to an equipment fault in the Werribee area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-WER:",
+      "aus:vic:vic-02-WER-R:"
+    ]
+  },
+  {
     "id": "f33af147-ce1f-538e-b074-5a98c29c7217",
     "first_seen": "2026-12-18T04:52:43.586264+00:00",
     "header": "Minor Delay",
