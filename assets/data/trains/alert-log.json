@@ -1,5 +1,16 @@
 [
   {
+    "id": "6ff2f782-90b5-5932-a605-26f960d829c8",
+    "first_seen": "2026-12-18T01:17:58.269640+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 15 minutes now clearing after an earlier police request in the Hoppers Crossing area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-WER-R:",
+      "aus:vic:vic-02-WER:"
+    ]
+  },
+  {
     "id": "873ab69c-46aa-56a7-bf9b-c4db1dbed460",
     "first_seen": "2026-12-17T21:54:24.599509+00:00",
     "header": "Planned work: Essendon Station car space closure",
