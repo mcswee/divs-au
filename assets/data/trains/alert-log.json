@@ -1,5 +1,15 @@
 [
   {
+    "id": "df24655d-3206-5fee-b1b9-be7bf4a80545",
+    "first_seen": "2026-12-19T15:45:40.709595+00:00",
+    "header": "Planned work: Essendon Station car space closures",
+    "description": "1am Sunday 20 December to 12pm Wednesday 23 December 15 car spaces in the Russell Street car park will close due to project works.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-CGB:"
+    ]
+  },
+  {
     "id": "d2dcb8c3-837d-564f-83bf-da35acbf7d0a",
     "first_seen": "2026-12-19T10:34:07.318096+00:00",
     "header": "Minor Delay",
