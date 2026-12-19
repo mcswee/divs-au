@@ -1,5 +1,25 @@
 [
   {
+    "id": "d2dcb8c3-837d-564f-83bf-da35acbf7d0a",
+    "first_seen": "2026-12-19T10:34:07.318096+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 15 minutes due to a police request in the Springvale area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-CBE:"
+    ]
+  },
+  {
+    "id": "d710414d-18da-54f0-a2de-daabde0291ff",
+    "first_seen": "2026-12-19T10:34:07.318096+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 15 minutes due to a police request in the Springvale area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-PKM:"
+    ]
+  },
+  {
     "id": "085a36da-e0b2-5c49-88f5-fee482483353",
     "first_seen": "2026-12-18T11:03:50.642009+00:00",
     "header": "Minor Delay",
