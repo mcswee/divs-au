@@ -1,5 +1,16 @@
 [
   {
+    "id": "acb45dc0-e013-55e9-9023-26a69d35daa0",
+    "first_seen": "2026-12-20T10:41:26.262994+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 15 minutes now clearing after an earlier police request in the Werribee area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-WER:",
+      "aus:vic:vic-02-WER-R:"
+    ]
+  },
+  {
     "id": "df24655d-3206-5fee-b1b9-be7bf4a80545",
     "first_seen": "2026-12-19T15:45:40.709595+00:00",
     "header": "Planned work: Essendon Station car space closures",
