@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T05:31:15.988594",
+  "generated": "2026-12-20T19:10:53.310069",
   "groups": {
     "frankston": "Frankston / Stony Point",
     "burnley": "Burnley",
@@ -758,6 +758,13 @@
       ]
     },
     {
+      "id": "vic:rail:RCE",
+      "name": "Flemington Racecourse",
+      "groups": [
+        "showgrounds"
+      ]
+    },
+    {
       "id": "vic:rail:FSS",
       "name": "Flinders Street",
       "groups": [
@@ -766,6 +773,7 @@
         "clifton_hill",
         "frankston",
         "northern",
+        "showgrounds",
         "vline"
       ]
     },
@@ -1474,6 +1482,7 @@
       "groups": [
         "bayside",
         "northern",
+        "showgrounds",
         "vline"
       ]
     },
@@ -1839,6 +1848,7 @@
         "clifton_hill",
         "frankston",
         "northern",
+        "showgrounds",
         "vline"
       ]
     },
@@ -2157,8 +2167,7 @@
       "id": "vic:rail:WER",
       "name": "Werribee",
       "groups": [
-        "bayside",
-        "vline"
+        "bayside"
       ]
     },
     {
