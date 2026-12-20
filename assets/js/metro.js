@@ -50,16 +50,23 @@ const expandedAlerts = new Set(); // alerts the visitor has opened
   renderQuickStations(); // <-- Draws the quick select chips
 })();
 
-// ── Quick Stations ────────────────────────────────────────────────────────────
+// Quick select stations (using actual names so we can look up the real IDs)
+const QUICK_STATION_NAMES = ['Flinders Street', 'Southern Cross', 'Richmond', 'Melbourne Central', 'Footscray'];
+
 function renderQuickStations() {
   const container = document.getElementById('quick-stations');
   if (!container) return;
   container.innerHTML = '';
-  QUICK_STATIONS.forEach(s => {
+  
+  QUICK_STATION_NAMES.forEach(name => {
+    // Find the actual station object from the loaded data
+    const s = stations.find(x => x.name.toLowerCase() === name.toLowerCase());
+    if (!s) return; // Skip if the name doesn't exactly match your data
+    
     const btn = document.createElement('button');
     btn.className = 'quick-chip';
     btn.type = 'button';
-    btn.textContent = s.name;
+    btn.textContent = s.name; 
     btn.addEventListener('click', () => {
       pickedId = s.id;
       document.getElementById('station-input').value = s.name;
@@ -279,18 +286,29 @@ function buildNextTrainBanner(nextDep) {
   const minsAway = actualMin - nowMin;
   
   const timeText = minsAway <= 0 ? 'Now' : minsAway === 1 ? '1 min' : `${minsAway} min`;
-  const platText = nextDep.plat || 'TBA';
+  const platText = nextDep.plat ? `Plat ${nextDep.plat}` : 'TBA';
   
+  // Get the line colour for the route chip
+  const colour = nextDep.colour || '#cccccc';
+
   const banner = document.createElement('button');
   banner.className = 'next-train-banner';
   banner.type = 'button';
-  banner.setAttribute('aria-label', `Next train: ${timeText}, Platform ${platText}, to ${nextDep.dest} on the ${nextDep.route} line. Click to view details.`);
+  banner.style.setProperty('--lc', colour);
+  banner.style.setProperty('--lc-text', readableText(colour));
+  banner.setAttribute('aria-label', `Next train: ${timeText}, Platform ${nextDep.plat || 'TBA'}, to ${nextDep.dest} on the ${nextDep.route} line. Click to view details.`);
   
+  // The exact two-line layout you asked for
   banner.innerHTML = `
-    <span class="ntb-label">Next train</span>
-    <span class="ntb-time chip chip-mins${minsAway <= 2 ? ' soon' : ''}">${timeText}</span>
-    <span class="ntb-plat chip">Plat ${platText}</span>
-    <span class="ntb-dest">${nextDep.dest} <span class="ntb-route">[${nextDep.route}]</span></span>
+    <div class="ntb-row1">
+      <span class="ntb-label">Next train</span>
+      <span class="ntb-time chip chip-mins${minsAway <= 2 ? ' soon' : ''}">${timeText}</span>
+      <span class="ntb-plat chip">${platText}</span>
+    </div>
+    <div class="ntb-row2">
+      <span class="ntb-dest">${nextDep.dest}</span>
+      <span class="chip chip-route">${nextDep.route}</span>
+    </div>
   `;
 
   banner.addEventListener('click', async () => {
