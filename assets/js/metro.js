@@ -1,3 +1,5 @@
+/* let me give you the js
+*/
 // Melbourne train departures (metro.html)
 // Data: /assets/data/trains/*.json   Live data: the Cloudflare Worker below (the API key lives there)
 
@@ -8,16 +10,6 @@ const POLL = 30_000;
 
 // Times are Melbourne time wherever the visitor is
 const MEL_FMT = new Intl.DateTimeFormat('en-AU', { timeZone: 'Australia/Melbourne', hourCycle: 'h23', hour: '2-digit', minute: '2-digit', weekday: 'short', year: 'numeric', month: '2-digit', day: '2-digit' });
-
-// Quick select stations (hardcoded heavy hitters)
-// Note: Make sure these IDs exactly match the 'id' field in your stations.json
-const QUICK_STATIONS = [
-  { id: 'flinders-street', name: 'Flinders St' },
-  { id: 'southern-cross', name: 'Southern Cross' },
-  { id: 'richmond', name: 'Richmond' },
-  { id: 'melbourne-central', name: 'Melb Central' },
-  { id: 'footscray', name: 'Footscray' }
-];
 
 // ── State ─────────────────────────────────────────────────────────────────────
 let stations    = [];
@@ -47,35 +39,7 @@ const expandedAlerts = new Set(); // alerts the visitor has opened
     setBoard('<p class="msg">Could not load station list.</p>');
   }
   initPicker();
-  renderQuickStations(); // <-- Draws the quick select chips
 })();
-
-// Quick select stations (using actual names so we can look up the real IDs)
-const QUICK_STATION_NAMES = ['Flinders Street', 'Southern Cross', 'Richmond', 'Melbourne Central', 'Footscray'];
-
-function renderQuickStations() {
-  const container = document.getElementById('quick-stations');
-  if (!container) return;
-  container.innerHTML = '';
-  
-  QUICK_STATION_NAMES.forEach(name => {
-    // Find the actual station object from the loaded data
-    const s = stations.find(x => x.name.toLowerCase() === name.toLowerCase());
-    if (!s) return; // Skip if the name doesn't exactly match your data
-    
-    const btn = document.createElement('button');
-    btn.className = 'quick-chip';
-    btn.type = 'button';
-    btn.textContent = s.name; 
-    btn.addEventListener('click', () => {
-      pickedId = s.id;
-      document.getElementById('station-input').value = s.name;
-      pickerClose();
-      loadStation(s.id);
-    });
-    container.appendChild(btn);
-  });
-}
 
 // ── Station picker ────────────────────────────────────────────────────────────
 // A drop-down list you can also type into: typing jumps to the first matching station
@@ -276,62 +240,6 @@ async function pollRT() {
   }
 }
 
-// ── Next Train Banner ─────────────────────────────────────────────────────────
-function buildNextTrainBanner(nextDep) {
-  if (!nextDep) return null;
-
-  const nowMin = nowMins();
-  const delay = rtDelay(nextDep.trip_id) ?? 0;
-  const actualMin = hm2min(nextDep.departs) + Math.round(delay / 60);
-  const minsAway = actualMin - nowMin;
-  
-  const timeText = minsAway <= 0 ? 'Now' : minsAway === 1 ? '1 min' : `${minsAway} min`;
-  const platText = nextDep.plat ? `Plat ${nextDep.plat}` : 'TBA';
-  
-  // Get the line colour for the route chip
-  const colour = nextDep.colour || '#cccccc';
-
-  const banner = document.createElement('button');
-  banner.className = 'next-train-banner';
-  banner.type = 'button';
-  banner.style.setProperty('--lc', colour);
-  banner.style.setProperty('--lc-text', readableText(colour));
-  banner.setAttribute('aria-label', `Next train: ${timeText}, Platform ${nextDep.plat || 'TBA'}, to ${nextDep.dest} on the ${nextDep.route} line. Click to view details.`);
-  
-  // The exact two-line layout you asked for
-  banner.innerHTML = `
-    <div class="ntb-row1">
-      <span class="ntb-label">Next train</span>
-      <span class="ntb-time chip chip-mins${minsAway <= 2 ? ' soon' : ''}">${timeText}</span>
-      <span class="ntb-plat chip">${platText}</span>
-    </div>
-    <div class="ntb-row2">
-      <span class="ntb-dest">${nextDep.dest}</span>
-      <span class="chip chip-route">${nextDep.route}</span>
-    </div>
-  `;
-
-  banner.addEventListener('click', async () => {
-    openTrip = nextDep.trip_id;
-    render();
-    await ensurePattern(nextDep.route);
-    render();
-    
-    setTimeout(() => {
-      const platKey = nextDep.plat || '—';
-      const platId = 'plat-' + safeFn(platKey);
-      const target = document.getElementById(platId);
-      if (target) {
-        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        target.setAttribute('tabindex', '-1');
-        target.focus({ preventScroll: true });
-      }
-    }, 50);
-  });
-
-  return banner;
-}
-
 // ── Render ────────────────────────────────────────────────────────────────────
 function render() {
   if (!stationData) return;
@@ -368,6 +276,12 @@ function render() {
   const isSouthernCross = stationData.name === 'Southern Cross';
   upcoming.forEach(d => {
     if (d.group === 'vline') {
+      // V/Line has no platform data. At Southern Cross every departure is
+      // "down" (nothing terminates there), so grouping by direction alone
+      // would merge every line into one bucket and bury less-frequent
+      // services — group by route instead. Everywhere else, combine all
+      // routes together into a single "next 3 up" / "next 3 down" so e.g.
+      // Footscray isn't showing six separate near-empty V/Line sections.
       const dir = vlineDirection(d.route, d.dest);
       const key = isSouthernCross ? d.route : dir;
       if (!vlineGroups[key]) vlineGroups[key] = { route: d.route, dir, deps: [] };
@@ -391,12 +305,6 @@ function render() {
 
   const stationAlerts = alertsForStation();
   if (stationAlerts.length) frag.appendChild(buildAlerts(stationAlerts));
-
-  // ---> Next Train Banner injected here <---
-  if (upcoming.length > 0) {
-    const banner = buildNextTrainBanner(upcoming[0]);
-    if (banner) frag.appendChild(banner);
-  }
 
   if (!plats.length && !vlineKeys.length) {
     const msg = el('p', 'msg');
@@ -437,12 +345,19 @@ const SHOW_EFFECTS = new Set([
   'NO_SERVICE', 'REDUCED_SERVICE', 'SIGNIFICANT_DELAYS', 'MODIFIED_SERVICE', 'OTHER_EFFECT'
 ]);
 
+// City-bound terminus check: anything ending at Southern Cross or Flinders
+// Street is "up"; everything else is "down". A V/Line train that runs in
+// the country but terminates in the suburbs would be mislabeled by this,
+// but that's rare enough that a service alert will almost always be up
+// alongside it anyway.
 const VLINE_UP_TERMINI = new Set(['Southern Cross', 'Flinders Street']);
 
 function vlineDirection(route, dest) {
   return VLINE_UP_TERMINI.has(dest) ? 'up' : 'down';
 }
 
+// PTV boilerplate that pads out nearly every alert description; stripped so
+// the alert box shows only the actual disruption info.
 const ALERT_BOILERPLATE = [
   'Check information displays and listen for announcements as services may be altered at short notice.',
   'Check information displays and listen for announcements as some trains may be altered or delayed during recovery.',
@@ -469,6 +384,7 @@ function cleanAlertText(desc) {
     .trim();
 }
 
+// Consistent category per alert, used to pick an icon and to key deduplication.
 const ALERT_CATEGORY = {
   'Cancellation':      'cancellation',
   'Major Delay':       'delay_major',
@@ -509,6 +425,9 @@ function categoriseAlert(header) {
 const TUNNEL_TERMINI = { Pakenham: 'PKM', Cranbourne: 'CBE' };
 const NAME_BY_CODE = Object.fromEntries(Object.entries(ROUTE_CODES).map(([n, c]) => [c, n]));
 
+// Line codes an alert applies to. Metro Tunnel trip cancellations use a
+// different route id (vic-05-…), so those are matched on the terminus named
+// in the description instead.
 const alertCodes = a => a.routes.some(r => r.includes('vic-05-'))
   ? Object.entries(TUNNEL_TERMINI).filter(([n]) => a.description.includes(n)).map(([, c]) => c)
   : [...new Set(a.routes.map(r => r.match(/^aus:vic:vic-02-([A-Za-z0-9]+)/)?.[1]).filter(Boolean))];
@@ -523,6 +442,8 @@ function alertsForStation() {
   const matched = rtData.alerts
     .filter(a => {
       if (!SHOW_EFFECTS.has(a.effect)) return false;
+      // Station car-park/car-space/night-works notices: real but don't affect
+      // train running, so keep them out of the live board.
       if (a.effect === 'OTHER_EFFECT' && a.header.startsWith('Planned work')) return false;
       return alertCodes(a).some(c => codes.has(c));
     })
@@ -535,6 +456,10 @@ function alertsForStation() {
         .map(c => ({ name: NAME_BY_CODE[c], colour: colourOf[NAME_BY_CODE[c]] })),
     }));
 
+  // Route-split alerts (the same disruption logged once per affected route)
+  // carry identical header+description text, so merge on that rather than
+  // on `id` — the id can differ per route for what's really one alert — and
+  // combine the lines they affect.
   const merged = new Map();
   matched.forEach(a => {
     const key = `${a.header}|${a.description}`;
@@ -544,6 +469,10 @@ function alertsForStation() {
   });
   const list = [...merged.values()].map(a => ({ ...a, lines: a.lines.sort((x, y) => x.name.localeCompare(y.name)) }));
 
+  // Planned works are published twice: a "right now" alert (header "Planned
+  // Works", REDUCED_SERVICE) and an advance notice for the whole period
+  // ("Planned work: …", MODIFIED_SERVICE). While the live one is up, hide the
+  // advance notice if it covers the same line and names the same places.
   const live = list.filter(a => a.header === 'Planned Works' && a.effect === 'REDUCED_SERVICE');
   return list.filter(a => {
     if (!(a.header.startsWith('Planned work:') && a.effect === 'MODIFIED_SERVICE')) return true;
@@ -599,7 +528,6 @@ function buildAlerts(alerts) {
 // ── Platform ──────────────────────────────────────────────────────────────────
 function buildPlatform(plat, services, rawLabel) {
   const sec = el('section', 'platform');
-  sec.id = 'plat-' + safeFn(plat); // <-- Added ID for the Next Train scroll target
   const hdr = el('h2', 'platform-hdr');
   hdr.textContent = rawLabel ? plat : (plat === '—' ? 'No platform data' : `Platform ${plat}`);
   const list = el('ul', 'dep-list');
@@ -630,6 +558,7 @@ function buildDep(dep) {
   const actualMin = schedMin + Math.round(delaySec / 60);
   const minsAway  = actualMin - nowMin;
 
+  // two lines: time | destination | countdown, then status | route and stopping type
   const schedDisplay  = dep.departs;
   const actualDisplay = toHHMM(actualMin);
   const minuteChanged = schedDisplay !== actualDisplay;
@@ -697,9 +626,12 @@ async function ensurePattern(route) {
   }
 }
 
+// City Loop: a train that stops at any of these is running the loop; one that touches Flinders Street
+// without doing so is running direct. Only the lines that can do either are labelled.
 const LOOP_ONLY      = ['parliament', 'melbourne central', 'flagstaff'];
 const DIRECT_PARTNER = { burnley: 'richmond', frankston: 'richmond', clifton_hill: 'jolimont', northern: 'southern cross' };
 
+// Returns the stops with a "Direct to X" row where a non-loop train avoids the loop
 function markDirect(dep, full, stops) {
   const partner = DIRECT_PARTNER[dep.group];
   if (!partner) return stops;
@@ -708,10 +640,11 @@ function markDirect(dep, full, stops) {
   if (viaLoop) return stops;
 
   const out = [];
-  let prev = null;                                    
+  let prev = null;                                    // last real stop added
   for (let i = 0; i < stops.length; i++) {
     const [name] = stops[i];
     if (name === '__EXP__') {
+      // an "express" row at a direct hop is replaced by the label below
       const next = stops.slice(i + 1).find(([n]) => n !== '__EXP__');
       if (prev && next && isDirectHop(dep.group, prev, next[0], partner)) continue;
       out.push(stops[i]);
@@ -724,6 +657,9 @@ function markDirect(dep, full, stops) {
   return out;
 }
 
+// Northern lines: the hop into Southern Cross from Flinders Street or North Melbourne (either way round),
+// where a loop train would go to Parliament or Flagstaff instead.
+// Other lines: the hop between Flinders Street and its direct partner.
 function isDirectHop(group, a, b, partner) {
   const [x, y] = [a.toLowerCase(), b.toLowerCase()];
   if (group === 'northern') return y === 'southern cross' && (x === 'flinders street' || x === 'north melbourne');
@@ -779,6 +715,7 @@ function buildPattern(dep) {
     wrap.appendChild(row);
   });
 
+  // the stop list can end before the service does (e.g. a train that carries on beyond the stops listed)
   const norm = n => n.trim().toLowerCase();
   if (!stops.some(([n]) => n !== '__EXP__' && norm(n) === norm(dep.dest))) {
     const more = el('li', 'pat-express');
@@ -827,6 +764,8 @@ function setBoard(h) {
 
 function patternId(dep) { return 'pat-' + safeFn(dep.trip_id); }
 
+// short messages for screen readers (the board itself is not a live region,
+// because it is redrawn every 15 seconds)
 function announce(message) {
   const region = document.getElementById('board-status');
   if (!region) return;
@@ -834,6 +773,7 @@ function announce(message) {
   setTimeout(() => { region.textContent = message; }, 30);
 }
 
+// the board is redrawn on every tick: keep keyboard focus on the same row or alert
 function swapBoard(frag) {
   const board = document.getElementById('board');
   const active = document.activeElement;
@@ -846,6 +786,7 @@ function swapBoard(frag) {
   }
 }
 
+// white or near-black text, whichever reads better on the route colour
 function readableText(colour) {
   const m = /^#?([0-9a-f]{6})$/i.exec(colour || '');
   if (!m) return '#ffffff';
