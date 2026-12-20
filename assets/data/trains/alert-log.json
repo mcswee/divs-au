@@ -1,5 +1,45 @@
 [
   {
+    "id": "9757e0e4-fd72-5460-912c-d44e3dc9dc38",
+    "first_seen": "2026-12-20T21:17:08.463285+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 15 minutes due to an equipment fault in the Camberwell area. Trains may depart from an altered platforms for stations between Camberwell and Burnley. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-ALM:"
+    ]
+  },
+  {
+    "id": "c962bfec-ee2a-5c0f-8563-48dd6ec864f3",
+    "first_seen": "2026-12-20T21:17:08.463285+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 15 minutes due to an equipment fault in the Camberwell area. Trains may depart from an altered platforms for stations between Camberwell and Burnley. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-BEG:"
+    ]
+  },
+  {
+    "id": "6395b2dd-201b-5ae8-85b0-28787ebcb0a3",
+    "first_seen": "2026-12-20T21:17:08.463285+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 15 minutes due to an equipment fault in the Camberwell area. Trains may depart from an altered platforms for stations between Camberwell and Burnley. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-LIL:"
+    ]
+  },
+  {
+    "id": "ff4fbadd-5de6-5840-9ff6-0e3cff965654",
+    "first_seen": "2026-12-20T21:17:08.463285+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes due to an equipment fault in the Sandringham area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-SHM:"
+    ]
+  },
+  {
     "id": "acb45dc0-e013-55e9-9023-26a69d35daa0",
     "first_seen": "2026-12-20T10:41:26.262994+00:00",
     "header": "Minor Delay",
