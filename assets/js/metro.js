@@ -39,6 +39,34 @@ const expandedAlerts = new Set(); // alerts the visitor has opened
   initPicker();
 })();
 
+//── Quick  Pick────────────────────────────────────────────────────────────
+
+const QUICK_STATIONS = [
+  { id: 'flinders-street', name: 'Flinders St' },
+  { id: 'southern-cross', name: 'Southern Cross' },
+  { id: 'richmond', name: 'Richmond' },
+  { id: 'melbourne-central', name: 'Melb Central' },
+  { id: 'footscray', name: 'Footscray' }
+];
+
+function renderQuickStations() {
+  const container = document.getElementById('quick-stations');
+  if (!container) return;
+  container.innerHTML = '';
+  QUICK_STATIONS.forEach(s => {
+    const btn = document.createElement('button');
+    btn.className = 'quick-chip';
+    btn.type = 'button';
+    btn.textContent = s.name;
+    btn.addEventListener('click', () => {
+      pickedId = s.id;
+      document.getElementById('station-input').value = s.name;
+      loadStation(s.id);
+    });
+    container.appendChild(btn);
+  });
+}
+
 // ── Station picker ────────────────────────────────────────────────────────────
 // A drop-down list you can also type into: typing jumps to the first matching station
 // (name starts with what you typed, then name contains it). The list stays complete.
