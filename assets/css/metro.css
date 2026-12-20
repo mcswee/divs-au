@@ -308,10 +308,9 @@
 }
 
 .metro-page .next-train-banner {
-  display: grid;
-  grid-template-columns: auto auto auto 1fr;
-  align-items: center;
-  gap: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
   width: 100%;
   padding: 16px;
   margin-bottom: 20px;
@@ -333,25 +332,22 @@
   outline-offset: 2px;
 }
 
+.metro-page .ntb-row1,
+.metro-page .ntb-row2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
 .metro-page .ntb-label {
-  font-size: 0.8rem;
+  font-size: 0.95rem;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--text-highlight);
 }
 
 .metro-page .ntb-dest {
-  font-size: 1.1rem;
+  font-size: 1.15rem;
   font-weight: 700;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.metro-page .ntb-route {
-  font-weight: 400;
-  color: var(--text-highlight);
 }
 
 /* Make sure the platform sections have an ID so we can scroll to them */
