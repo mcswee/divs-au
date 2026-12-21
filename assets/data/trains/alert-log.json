@@ -1,5 +1,15 @@
 [
   {
+    "id": "4925bae6-ad5a-5875-91b8-c28298e9075d",
+    "first_seen": "2026-12-21T00:37:10.114669+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes due to a wildlife rescue in the South Morang area.  Trains may be held on available platforms.  Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-MDD:"
+    ]
+  },
+  {
     "id": "9757e0e4-fd72-5460-912c-d44e3dc9dc38",
     "first_seen": "2026-12-20T21:17:08.463285+00:00",
     "header": "Minor Delay",
