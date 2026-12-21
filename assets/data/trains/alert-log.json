@@ -1,5 +1,15 @@
 [
   {
+    "id": "49cb3e2c-e83c-5c27-9185-04ba095ec605",
+    "first_seen": "2026-12-21T04:58:57.545740+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes due to an equipment fault in the Elsternwick area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-SHM:"
+    ]
+  },
+  {
     "id": "4925bae6-ad5a-5875-91b8-c28298e9075d",
     "first_seen": "2026-12-21T00:37:10.114669+00:00",
     "header": "Minor Delay",
