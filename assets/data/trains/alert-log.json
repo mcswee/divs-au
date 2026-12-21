@@ -1,5 +1,15 @@
 [
   {
+    "id": "7568c912-30fc-5ab8-822c-b2ef6e17f866",
+    "first_seen": "2026-12-21T21:36:45.583849+00:00",
+    "header": "Planned work: Keon Park Station lift works",
+    "description": "Tuesday 22 December Due to lift works, one lift will remain closed at all times. For your safety, please follow signage and use the alternative lift.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-MDD:"
+    ]
+  },
+  {
     "id": "f323471f-47ab-51ce-8fc9-cc73c3289ffd",
     "first_seen": "2026-12-21T12:51:44.913947+00:00",
     "header": "Planned Works",
