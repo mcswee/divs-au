@@ -1,5 +1,66 @@
 [
   {
+    "id": "9c256de9-0967-517f-a930-3855740d72e7",
+    "first_seen": "2026-12-22T06:17:05.590823+00:00",
+    "header": "Suspended",
+    "description": "Buses replace trains between Frankston and Stony Point due to a train fault.  Replacement buses will operate in lieu of scheduled trains. Allow an extra 30 minutes for your journey. A train service will operate between Frankston and Flinders Street.  Check information displays and listen for announcements.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-STY:"
+    ]
+  },
+  {
+    "id": "a4c2089c-9827-5b0e-bf0b-f38494fc4ac3",
+    "first_seen": "2026-12-22T06:17:05.590823+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes for select services due to an equipment fault in the Southern Cross area.  Select services may also run direct to/from Flinders Street (not via the City Loop).  Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-ALM:"
+    ]
+  },
+  {
+    "id": "6dd85f6b-d676-524a-b6ee-a1ad580a1553",
+    "first_seen": "2026-12-22T06:17:05.590823+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes for select services due to an equipment fault in the Southern Cross area.  Select services may also run direct to/from Flinders Street (not via the City Loop).  Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-BEG:"
+    ]
+  },
+  {
+    "id": "62c4301c-5e97-5c1f-894a-5f9ec57f5c09",
+    "first_seen": "2026-12-22T06:17:05.590823+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes for select services due to an equipment fault in the Southern Cross area.  Select services may also run direct to/from Flinders Street (not via the City Loop).  Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-LIL:"
+    ]
+  },
+  {
+    "id": "1d50911c-6cdc-5d7b-8d6b-86abb4939f99",
+    "first_seen": "2026-12-22T06:17:05.590823+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes for select services due to an equipment fault in the Southern Cross area.  Select services may also run direct to/from Flinders Street (not via the City Loop).  Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-GWY:"
+    ]
+  },
+  {
+    "id": "e9cf24a3-b1cb-56f8-9d82-0e56665b92ec",
+    "first_seen": "2026-12-22T06:17:05.590823+00:00",
+    "header": "Major Delay",
+    "description": "Delays up to 25 minutes now clearing after an earlier operational incident in the Sunbury area.  Select services may terminate/originate at intermediate stations.  Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-SUY-R:",
+      "aus:vic:vic-02-SUY:"
+    ]
+  },
+  {
     "id": "7568c912-30fc-5ab8-822c-b2ef6e17f866",
     "first_seen": "2026-12-21T21:36:45.583849+00:00",
     "header": "Planned work: Keon Park Station lift works",
