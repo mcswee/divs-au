@@ -14,52 +14,52 @@
 
   var STATE_FILES = {
     act: {
-      geojson: "/assets/data/act_sa1.geojson",
-      csv: "/assets/data/act_sa1.csv",
+      geojson: "/assets/data/tool/ct_sa1.geojson",
+      csv: "/assets/data/tool/act_sa1.csv",
       center: [-35.3, 149.1],
       zoom: 8
     },
     sa: {
-      geojson: "/assets/data/sa_sa1.geojson",
-      csv: "/assets/data/sa_sa1.csv",
+      geojson: "/assets/data/tool/sa_sa1.geojson",
+      csv: "/assets/data/tool/sa_sa1.csv",
       center: [-31.8, 135.55],
       zoom: 6
     },
     tas: {
-      geojson: "/assets/data/tas_sa1.geojson",
-      csv: "/assets/data/tas_sa1.csv",
+      geojson: "/assets/data/tool/tas_sa1.geojson",
+      csv: "/assets/data/tool/tas_sa1.csv",
       center: [-42.0, 146.8],
       zoom: 7
     },
     nt: {
-      geojson: "/assets/data/nt_sa1.geojson",
-      csv: "/assets/data/nt_sa1.csv",
+      geojson: "/assets/data/tool/nt_sa1.geojson",
+      csv: "/assets/data/tool/nt_sa1.csv",
       center: [-42.0, 146.8],
       zoom: 7
     },
-        qld: {
-      geojson: "/assets/data/qld_sa1.geojson",
-      csv: "/assets/data/qld_sa1.csv",
-      center: [-23.0, 144.5], 
-      zoom: 5                 
+    qld: {
+      geojson: "/assets/data/tool/qld_sa1.geojson",
+      csv: "/assets/data/tool/qld_sa1.csv",
+      center: [-23.0, 144.5],
+      zoom: 5
     },
-        nt: {
-     geojson: "/assets/data/nt_sa1.geojson",
-     csv: "/assets/data/nt_sa1.csv",
-     center: [-19.5, 133.5],
-     zoom: 5
+    nt: {
+      geojson: "/assets/data/tool/nt_sa1.geojson",
+      csv: "/assets/data/tool/nt_sa1.csv",
+      center: [-19.5, 133.5],
+      zoom: 5
     }
 
   };
 
   // Division colours: the first twelve are used in order, then they repeat.
   var COLOURS = [
-    { hex: "#336699", name: "Blue" },       { hex: "#a3203b", name: "Crimson" },
-    { hex: "#0b6b3a", name: "Green" },      { hex: "#b3791e", name: "Amber" },
-    { hex: "#6a4c93", name: "Purple" },     { hex: "#1f7a8c", name: "Teal" },
-    { hex: "#c2541f", name: "Orange" },     { hex: "#5f9ad9", name: "Sky blue" },
+    { hex: "#336699", name: "Blue" }, { hex: "#a3203b", name: "Crimson" },
+    { hex: "#0b6b3a", name: "Green" }, { hex: "#b3791e", name: "Amber" },
+    { hex: "#6a4c93", name: "Purple" }, { hex: "#1f7a8c", name: "Teal" },
+    { hex: "#c2541f", name: "Orange" }, { hex: "#5f9ad9", name: "Sky blue" },
     { hex: "#84b366", name: "Light green" }, { hex: "#b157bd", name: "Magenta" },
-    { hex: "#e3c06d", name: "Sand" },       { hex: "#8a694d", name: "Brown" }
+    { hex: "#e3c06d", name: "Sand" }, { hex: "#8a694d", name: "Brown" }
   ];
 
   // ---- runtime state ----
@@ -105,10 +105,10 @@
 
   function setupMap() {
     map = L.map("tool-map", { preferCanvas: true });
-L.tileLayer("https://basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}.png?key=cb1_3li0_1_3bd3e03fbf5a91dbb6cb9f61", {
-  attribution: 'Tiles &copy; <a href="https://carto.com/attributions">CARTO</a> | SA1 data <a href="/copyright/">ABS</a>',
-  maxZoom: 19
-}).addTo(map);
+    L.tileLayer("https://basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}.png?key=cb1_3li0_1_3bd3e03fbf5a91dbb6cb9f61", {
+      attribution: 'Tiles &copy; <a href="https://carto.com/attributions">CARTO</a> | SA1 data <a href="/copyright/">ABS</a>',
+      maxZoom: 19
+    }).addTo(map);
   }
 
   function loadState(stateKey) {
@@ -180,7 +180,7 @@ L.tileLayer("https://basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}.png
           onSa1DoubleClick(code);
         });
         lyr.on("mouseover", function () { lyr.setStyle({ weight: 2 }); });
-        lyr.on("mouseout", function () { 
+        lyr.on("mouseout", function () {
           var division = assignment[code];
           var colour = division ? (divisionColours[division] || "#999") : "#999";
           lyr.setStyle({ color: "#ffffff", weight: 0.6, fillColor: colour, fillOpacity: 0.45 });
@@ -520,7 +520,7 @@ L.tileLayer("https://basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}.png
       '<span class="sr-only">' + (isLow ? "Lowest allowed: " : "Highest allowed: ") + '</span>' +
       Math.round(value).toLocaleString() +
       (bad ? '<span aria-hidden="true"> &#9888;</span><span class="sr-only">, a division is ' + (isLow ? "under" : "over") + ' this limit</span>' : "") +
-    '</span>';
+      '</span>';
   }
 
   function limitsHtml(label, low, high, stat) {
@@ -580,12 +580,12 @@ L.tileLayer("https://basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}.png
 
       li.innerHTML =
         '<div class="division-row-top">' +
-          '<button type="button" class="div-swatch-btn" data-role="colour" data-division="' + safe + '" aria-haspopup="true" aria-expanded="false" aria-label="Change colour for ' + safe + ', currently ' + colourNameFor(divisionColours[name]) + '">' +
-            '<span class="div-swatch" style="background:' + divisionColours[name] + '"></span>' +
-          '</button>' +
-          '<button type="button" class="div-name" data-role="select" data-division="' + safe + '" aria-pressed="' + isActive + '">' + safe + '</button>' +
-          '<span class="div-sa1-count">' + t.count + ' SA1' + (t.count === 1 ? "" : "s") + '</span>' +
-          '<button type="button" class="div-action" data-role="rename" data-division="' + safe + '" aria-label="Rename ' + safe + '"><span aria-hidden="true">&#9998;</span></button>' +
+        '<button type="button" class="div-swatch-btn" data-role="colour" data-division="' + safe + '" aria-haspopup="true" aria-expanded="false" aria-label="Change colour for ' + safe + ', currently ' + colourNameFor(divisionColours[name]) + '">' +
+        '<span class="div-swatch" style="background:' + divisionColours[name] + '"></span>' +
+        '</button>' +
+        '<button type="button" class="div-name" data-role="select" data-division="' + safe + '" aria-pressed="' + isActive + '">' + safe + '</button>' +
+        '<span class="div-sa1-count">' + t.count + ' SA1' + (t.count === 1 ? "" : "s") + '</span>' +
+        '<button type="button" class="div-action" data-role="rename" data-division="' + safe + '" aria-label="Rename ' + safe + '"><span aria-hidden="true">&#9998;</span></button>' +
         '</div>' +
         statusLine("Actual", t.actual, actualStatus, actualPct) +
         statusLine("Projected", t.projected, projectedStatus, projectedPct) +
@@ -598,7 +598,7 @@ L.tileLayer("https://basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}.png
       var controls = el.divisionList.querySelectorAll("[data-role]");
       for (var i = 0; i < controls.length; i++) {
         if (controls[i].getAttribute("data-division") === focusKey.division &&
-            controls[i].getAttribute("data-role") === focusKey.role) {
+          controls[i].getAttribute("data-role") === focusKey.role) {
           controls[i].focus();
           break;
         }
@@ -625,8 +625,8 @@ L.tileLayer("https://basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}.png
     var pctText = pct === null ? "" : " (" + (pct > 0 ? "+" : "") + pct.toFixed(1) + "%)";
     return (
       '<div class="status-line status-' + status + '">' +
-        '<span>' + label + ': ' + value.toLocaleString() + pctText + '</span>' +
-        '<span class="status-tag">' + statusLabel(status) + '</span>' +
+      '<span>' + label + ': ' + value.toLocaleString() + pctText + '</span>' +
+      '<span class="status-tag">' + statusLabel(status) + '</span>' +
       '</div>'
     );
   }
@@ -705,9 +705,9 @@ L.tileLayer("https://basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}.png
 
     var stateKey = el.stateSelect.value;
     var today = new Date();
-    var dateStr = today.getFullYear() + "-" + 
-                  String(today.getMonth() + 1).padStart(2, "0") + "-" + 
-                  String(today.getDate()).padStart(2, "0");
+    var dateStr = today.getFullYear() + "-" +
+      String(today.getMonth() + 1).padStart(2, "0") + "-" +
+      String(today.getDate()).padStart(2, "0");
     var filename = "redistribution_" + stateKey + "_" + dateStr + ".csv";
 
     var blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
