@@ -1,5 +1,16 @@
 [
   {
+    "id": "a4db104f-0cae-55ec-b7dd-8d190b1dcd49",
+    "first_seen": "2026-12-22T20:30:41.819358+00:00",
+    "header": "Major Delay",
+    "description": "Delays up to 30 minutes due to an equipment fault in the Parkdale area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-FKN-R:",
+      "aus:vic:vic-02-FKN:"
+    ]
+  },
+  {
     "id": "f543cbba-ac74-59b7-a585-8c3c8546b34c",
     "first_seen": "2026-12-22T14:30:12.237251+00:00",
     "header": "Planned Works",
