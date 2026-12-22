@@ -1,5 +1,27 @@
 [
   {
+    "id": "f543cbba-ac74-59b7-a585-8c3c8546b34c",
+    "first_seen": "2026-12-22T14:30:12.237251+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between Newport and Werribee from 11:50pm to last train tonight, while project works take place. Note: Replacement buses will operate in one direction from Newport to Werribee during this time. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-WER:",
+      "aus:vic:vic-02-WER-R:"
+    ]
+  },
+  {
+    "id": "6c01b692-346e-51d4-8bb3-af310eb3330e",
+    "first_seen": "2026-12-22T14:30:12.237251+00:00",
+    "header": "Planned work: Emergency works between Victoria Park and Clifton Hill",
+    "description": "11.50pm to 4am each night, Monday 21 December to Wednesday 23 December  To improve the safety and efficiency of Melbourne\u2019s metropolitan rail network, critical safety works will be undertaken along the city and Mernda and Hurstbridge lines. These critical safety works form part of Metro\u2019s annual works program to maintain and renew the rail network.  What to expect:  medium to high level construction noise during the set up and use of the heavy machinery rail grinding works that will cause a short-term immediate increase in noise once completed, that will decrease over time increased noise, dust and local traffic in the works area or the rail corridor traffic management in place, as required.  Every effort will be made to carry out these works with respect for our valued neighbours. Works may be subject to change due to weather conditions and operational requirements.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-HBE:",
+      "aus:vic:vic-02-MDD:"
+    ]
+  },
+  {
     "id": "9c256de9-0967-517f-a930-3855740d72e7",
     "first_seen": "2026-12-22T06:17:05.590823+00:00",
     "header": "Suspended",
