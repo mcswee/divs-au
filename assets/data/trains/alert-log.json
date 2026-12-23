@@ -1,5 +1,55 @@
 [
   {
+    "id": "ff23a26c-6e1c-53e9-ad85-2027d094015e",
+    "first_seen": "2026-12-23T22:42:20.807543+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes after an equipment fault in the Flinders Street area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-BEG:"
+    ]
+  },
+  {
+    "id": "9c7b1e00-c361-54ff-9554-4395b8e29665",
+    "first_seen": "2026-12-23T22:42:20.807543+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes after an equipment fault in the Flinders Street area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-GWY:"
+    ]
+  },
+  {
+    "id": "ac7d7311-2ca9-5f28-8957-33aa09adf9d7",
+    "first_seen": "2026-12-23T22:42:20.807543+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes after an equipment fault in the Flinders Street area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-HBE:"
+    ]
+  },
+  {
+    "id": "21b0299d-58e9-5005-951e-208ea45ec26b",
+    "first_seen": "2026-12-23T22:42:20.807543+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes after an equipment fault in the Flinders Street area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-LIL:"
+    ]
+  },
+  {
+    "id": "8985dd85-91a8-5b9a-8ab5-aa5b96c154f3",
+    "first_seen": "2026-12-23T22:42:20.807543+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes after an equipment fault in the Flinders Street area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-MDD:"
+    ]
+  },
+  {
     "id": "debb9b3a-61b3-5a40-af1b-f192cf0320be",
     "first_seen": "2026-12-23T13:29:18.190379+00:00",
     "header": "Planned Works",
