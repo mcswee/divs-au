@@ -1,5 +1,16 @@
 [
   {
+    "id": "debb9b3a-61b3-5a40-af1b-f192cf0320be",
+    "first_seen": "2026-12-23T13:29:18.190379+00:00",
+    "header": "Planned Works",
+    "description": "Buses replace trains between Newport and Werribee from 11:50pm to last train tonight, while project works take place. Note: Replacement buses will operate in one direction from Newport to Werribee during this time. Allow extra travel time. Replacement buses are subject to local traffic conditions. Visit our Planned Works page for more information. Plan your journey at transport.vic.gov.au or call 1800 800 007.",
+    "effect": "REDUCED_SERVICE",
+    "routes": [
+      "aus:vic:vic-02-WER:",
+      "aus:vic:vic-02-WER-R:"
+    ]
+  },
+  {
     "id": "87ebeb0b-2031-528a-86eb-24f354448b73",
     "first_seen": "2026-12-22T22:51:32.623826+00:00",
     "header": "Minor Delay",
