@@ -1,5 +1,16 @@
 [
   {
+    "id": "6bc31399-2f6d-585e-9866-693b5d3fc4c5",
+    "first_seen": "2026-12-24T22:36:53.334326+00:00",
+    "header": "Suspended",
+    "description": "Buses replacing trains between Lilydale and Ringwood due to an Overhead Power Fault in the Mooroolbark area.  A train service will operate between Ringwood and Flinders Street, with delays to the service. Allow extra travel time of up to 30 minutes.  Check information displays and listen for announcements.",
+    "effect": "SIGNIFICANT_DELAYS",
+    "routes": [
+      "aus:vic:vic-02-LIL-R:",
+      "aus:vic:vic-02-LIL:"
+    ]
+  },
+  {
     "id": "ff23a26c-6e1c-53e9-ad85-2027d094015e",
     "first_seen": "2026-12-23T22:42:20.807543+00:00",
     "header": "Minor Delay",
