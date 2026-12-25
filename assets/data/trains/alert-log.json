@@ -1,5 +1,15 @@
 [
   {
+    "id": "c41fe297-3d29-5205-a581-59ca546a404d",
+    "first_seen": "2026-12-25T12:33:47.060258+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 10 minutes due to an equipment fault in the Brighton Beach area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-SHM:"
+    ]
+  },
+  {
     "id": "6bc31399-2f6d-585e-9866-693b5d3fc4c5",
     "first_seen": "2026-12-24T22:36:53.334326+00:00",
     "header": "Suspended",
