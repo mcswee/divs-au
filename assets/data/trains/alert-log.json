@@ -1,5 +1,16 @@
 [
   {
+    "id": "5c3cd3f6-f56d-5460-9bca-cc5913082985",
+    "first_seen": "2026-12-26T05:27:35.270093+00:00",
+    "header": "Minor Delay",
+    "description": "Delays up to 15 minutes due to a police request in the Sunbury area. Check information displays and listen for announcements as services may be altered at short notice.",
+    "effect": "OTHER_EFFECT",
+    "routes": [
+      "aus:vic:vic-02-SUY-R:",
+      "aus:vic:vic-02-SUY:"
+    ]
+  },
+  {
     "id": "c41fe297-3d29-5205-a581-59ca546a404d",
     "first_seen": "2026-12-25T12:33:47.060258+00:00",
     "header": "Minor Delay",
